@@ -1,7 +1,7 @@
 {
   "request": {
     "request_method": "POST",
-    "path": "/api/v1/dossiers/epd_id_index/fill_out_requests/",
+    "path": "/api/v1/dossiers/epd_id_index/fill_out_requests",
     "body": {
     "fill_out_request": {
       "questionnaire_keys": ["questionnaire_one"]

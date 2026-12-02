@@ -12,9 +12,16 @@ interface Props {
 
 const { json } = Astro.props;
 const body = json.response?.body;
+const status = json.response?.status;
 ---
 
 <h3>Sample request</h3>
 <RequestTabs request={json.request} response={json.response} />
 
-{body !== undefined && <Code code={JSON.stringify(body, null, 2)} lang="json" />}
+{body !== undefined && (
+  <Code
+    code={JSON.stringify(body, null, 2)}
+    lang="json"
+    title={status ? `Response (${status})` : "Response"}
+  />
+)}

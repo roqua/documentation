@@ -3,24 +3,14 @@ title: Fill Out Requests
 ---
 
 import Snapshot from "@components/Snapshot.astro";
+import fillOutRequestsCreateSnapshot from "@snapshots/rom/fill_out_requests_create.json";
 
 A fill_out_request specifies a list of questionnaires that need to be filled out within a certain timespan.
 At opened/reminder/expired a callback is made to the callback url.
 
 ## Create a FillOutRequest
 
-<Snapshot json={{
-  request: {
-    request_method: "POST",
-    path: "/api/v1/dossiers/:dossier_id/fill_out_request"
-  },
-  response: {
-    status: 200,
-    body: {
-      id: 1234
-    }
-  }
-}} />
+<Snapshot json={fillOutRequestsCreateSnapshot} />
 
 ### Parameters
 
@@ -39,7 +29,33 @@ Name                | Type               | Description
 `callback_url`      | `string`           | URL to call on events (see below).
 `reminders`         | `array of integer` | List of offsets in seconds after open_from to make a reminder callback.
 `open_from`         | `integer`          | Unix timestamp for when the questionnaires can be filled out. Defaults to Time.now
-`open_till`         | `integer`          | Unix timestamp for when the questionnaires expire. Default to never.
+`open_till`         | `integer`          | Unix timestamp for when the questionnaires expire. Defaults to the organization's response expiry period after `open_from`, or never when the organization has none.
+
+## Cancel a FillOutRequest
+
+Questionnaires of the fill out request that have not been filled out yet are withdrawn, so the respondent no longer sees them. Questionnaires that have already been filled out are kept. The response contains the cancelled fill out request.
+
+<Snapshot json={{
+  request: {
+    request_method: "DELETE",
+    path: "/api/v1/dossiers/:dossier_id/fill_out_requests/:id"
+  },
+  response: {
+    status: 200,
+    body: {
+      id: 1,
+      respondent_type: "patient_version",
+      completing_url: "https://default.example.com/client/session/new?token=8815c257"
+    }
+  }
+}} />
+
+### Parameters
+
+Name         | Type      | Description
+-------------|-----------|--------------
+`dossier_id` | `string`  | **Required**. Unique identifier for the patient.
+`id`         | `integer` | **Required**. The `id` returned when the fill out request was created.
 
 ## Callbacks
 
