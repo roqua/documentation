@@ -3,24 +3,14 @@ title: Fill Out Requests
 ---
 
 import Snapshot from "@components/Snapshot.astro";
+import fillOutRequestsCreateSnapshot from "@snapshots/rom/fill_out_requests_create.json";
 
 A fill_out_request specifies a list of questionnaires that need to be filled out within a certain timespan.
 At opened/reminder/expired a callback is made to the callback url.
 
 ## Create a FillOutRequest
 
-<Snapshot json={{
-  request: {
-    request_method: "POST",
-    path: "/api/v1/dossiers/:dossier_id/fill_out_request"
-  },
-  response: {
-    status: 200,
-    body: {
-      id: 1234
-    }
-  }
-}} />
+<Snapshot json={fillOutRequestsCreateSnapshot} />
 
 ### Parameters
 
