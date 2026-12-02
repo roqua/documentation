@@ -29,7 +29,7 @@ Name                | Type               | Description
 `callback_url`      | `string`           | URL to call on events (see below).
 `reminders`         | `array of integer` | List of offsets in seconds after open_from to make a reminder callback.
 `open_from`         | `integer`          | Unix timestamp for when the questionnaires can be filled out. Defaults to Time.now
-`open_till`         | `integer`          | Unix timestamp for when the questionnaires expire. Default to never.
+`open_till`         | `integer`          | Unix timestamp for when the questionnaires expire. Defaults to the organization's response expiry period after `open_from`, or never when the organization has none.
 
 ## Cancel a FillOutRequest
 
