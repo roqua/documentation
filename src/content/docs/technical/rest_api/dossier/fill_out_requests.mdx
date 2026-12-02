@@ -31,6 +31,32 @@ Name                | Type               | Description
 `open_from`         | `integer`          | Unix timestamp for when the questionnaires can be filled out. Defaults to Time.now
 `open_till`         | `integer`          | Unix timestamp for when the questionnaires expire. Default to never.
 
+## Cancel a FillOutRequest
+
+Questionnaires of the fill out request that have not been filled out yet are withdrawn, so the respondent no longer sees them. Questionnaires that have already been filled out are kept. The response contains the cancelled fill out request.
+
+<Snapshot json={{
+  request: {
+    request_method: "DELETE",
+    path: "/api/v1/dossiers/:dossier_id/fill_out_requests/:id"
+  },
+  response: {
+    status: 200,
+    body: {
+      id: 1,
+      respondent_type: "patient_version",
+      completing_url: "https://default.example.com/client/session/new?token=8815c257"
+    }
+  }
+}} />
+
+### Parameters
+
+Name         | Type      | Description
+-------------|-----------|--------------
+`dossier_id` | `string`  | **Required**. Unique identifier for the patient.
+`id`         | `integer` | **Required**. The `id` returned when the fill out request was created.
+
 ## Callbacks
 
 For each event the callback url is called with the following params:
