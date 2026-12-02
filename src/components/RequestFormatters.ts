@@ -107,22 +107,9 @@ export function formatPowerShellCommand(request: RequestData): string {
   psCommand += `}\n\n`;
   
   if (hasBody) {
-    psCommand += `$body = @{\n`;
-    
-    // Convert JSON body to PowerShell hashtable syntax
-    const bodyEntries = Object.entries(body).map(([key, value]) => {
-      if (typeof value === 'object' && value !== null) {
-        const nestedEntries = Object.entries(value).map(([nestedKey, nestedValue]) => {
-          return `        ${nestedKey} = "${nestedValue}"`;
-        }).join('\n');
-        return `    ${key} = @{\n${nestedEntries}\n    }`;
-      } else {
-        return `    ${key} = "${value}"`;
-      }
-    }).join('\n');
-    
-    psCommand += bodyEntries;
-    psCommand += `\n} | ConvertTo-Json\n\n`;
+    // A literal JSON here-string keeps arrays and nesting intact, which
+    // a hashtable piped through ConvertTo-Json would not.
+    psCommand += `$body = @'\n${JSON.stringify(body, null, 2)}\n'@\n\n`;
   }
   
   // Replace path parameters with variable references
