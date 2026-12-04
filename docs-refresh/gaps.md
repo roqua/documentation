@@ -17,7 +17,7 @@ Paths in the Docs column are relative to `src/content/docs/docs/`.
 | "Non-respons" (create, and view/edit an existing one from the timeline) | Fill-out wizard; timeline item | covered: `epd/measure/measurements/non-respons.mdx` | | |
 | "Auto-Protocollen" page (active, "Afgelopen en gestopte automatische protocollen", "Nieuw automatisch protocol starten", detail page) | Menu > Data verzamelen > Auto-Protocollen | covered: `epd/measure/automatic_protocols.mdx` | | The "Afgelopen en gestopte automatische protocollen" page is not covered: nothing in the app links to it. |
 | "Uitnodigingsbrieven" (create) | Menu > Data verzamelen > Uitnodigingsbrieven | covered: `epd/measure/notifications.mdx` | | |
-| Notification detail ("Notificatie details": delivery status, sent attempts, bounce reason) | Click a notification in the timeline | partly: `epd/measure/notifications.mdx` (step 4) | medium | Delivery status and attempts are new (2026-08-18). Clinicians will see "niet bezorgd" and need to know what to do. |
+| Notification detail ("Notificatie details": delivery status, sent attempts, bounce reason) | Click a notification in the timeline | covered: `epd/measure/notifications.mdx` | | |
 | "Sociale netwerken" | Menu > Data verzamelen (only when RoQua has set up an interview for the organization) | none | medium | New 2026-11-18. Used with the Petra research project. |
 | "Uitkomsten" (tabs "Overzicht", "Schalen", "Grafieken", "Antwoorden", "Uitleg") | Menu > Analyse > Uitkomsten | partly: `epd/outcome.mdx` | medium | "Overzicht" and "Uitleg" tabs are not described. Radar chart can show older fill-outs (2026-10-06). |
 | "Rapporten" (old flow, report detail, "Opnieuw genereren", print, PDF) | Menu > Analyse > Rapporten | partly: `epd/reports.mdx` | medium | Says the button is "bovenaan de timeline" and download is Word. Both outdated (see below). |
@@ -131,7 +131,6 @@ Paths in the Docs column are relative to `src/content/docs/docs/`.
 - `2026-03-09-roqua-admin-redesign-eerste-paginas.md`: Admin redesign → all admin screenshots
 - `2026-05-06-notificatietemplates-en-rechten.md`: template editor with SMS preview and history; assign only rights you hold → `admin/rom_config/invitation_templates.mdx`, `admin/users.mdx`
 - `2026-07-12-voornaamwoorden-instelbaar-patienten.md`: pronouns per patient → `epd/client-data.mdx`
-- `2026-08-18-niet-bezorgde-notificatie-zichtbaar.md` and `2026-08-18-verzendpogingen-notificaties.md`: delivery status on notifications → `epd/measure/notifications.mdx`
 - `2026-08-25-nieuwe-indeling-admin-navigatie.md`: new admin sidebar groups (Dossiers, ROM-config, Data, Integratie, Gebruikers, Organisatie) → docs sidebar structure under `admin/` (the "Overig" group no longer exists)
 - `2026-08-26-dossierbronnen-admin.md`: "Dossierbronnen" → new page under `admin/integration/`
 - `2026-08-28-oru-koppeling-pagina.md`: ORU settings moved to "ORU-koppeling" → move section out of `admin/settings.mdx` into a new integration page

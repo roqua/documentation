@@ -90,10 +90,10 @@ otherwise names an old spec in `roqua`, which we no longer use (see `themes.md` 
 | `/screenshots/epd/measure-professional.png` | `epd/measure/measurements/index.mdx` | done | `scripts/screenshots/epd/measure/measurements/index` |
 | `/screenshots/epd/measure-klaarzetten-kiezen.png` | `epd/measure/measurements/klaarzetten.mdx` | done | `scripts/screenshots/epd/measure/measurements/klaarzetten` |
 | `/screenshots/epd/measure-klaarzetten.png` | `epd/measure/measurements/klaarzetten.mdx` | done | `scripts/screenshots/epd/measure/measurements/klaarzetten` |
-| `/screenshots/epd/notifications-create1.png` | [epd/measure/notifications.md](pages/epd/measure/notifications.md) | ok | none |
-| `/screenshots/epd/notifications-create2.png` | [epd/measure/notifications.md](pages/epd/measure/notifications.md) | ok | none |
-| `/screenshots/epd/notifications-create3.png` | [epd/measure/notifications.md](pages/epd/measure/notifications.md) | ok | none |
-| `/screenshots/epd/notifications-show.png` | [epd/measure/notifications.md](pages/epd/measure/notifications.md) | ok | none |
+| `/screenshots/epd/notifications-create1.png` | `epd/measure/notifications.mdx` | done | `scripts/screenshots/epd/measure/notifications` |
+| `/screenshots/epd/notifications-create2.png` | `epd/measure/notifications.mdx` | done | `scripts/screenshots/epd/measure/notifications` |
+| `/screenshots/epd/notifications-create3.png` | `epd/measure/notifications.mdx` | done | `scripts/screenshots/epd/measure/notifications` |
+| `/screenshots/epd/notifications-show.png` | `epd/measure/notifications.mdx` | done | `scripts/screenshots/epd/measure/notifications` |
 | `/screenshots/epd/overview_autoprotocol_section.png` | [epd/overview/index.md](pages/epd/overview/index.md) | ok | none |
 | `/screenshots/epd/overview_pending_section.png` | [epd/overview/index.md](pages/epd/overview/index.md) | ok | none |
 | `/screenshots/epd/overview_selfinit_section.png` | [epd/overview/index.md](pages/epd/overview/index.md) | ok | none |
