@@ -57,7 +57,6 @@ otherwise names an old spec in `roqua`, which we no longer use (see `themes.md` 
 | `/screenshots/client_portal_manage_login_3.png` | [epd/client-portal-login.md](pages/epd/client-portal-login.md) | outdated | none |
 | `/screenshots/eerste_gebruik_1.png` | [epd/first_use.md](pages/epd/first_use.md) | outdated | none |
 | `/screenshots/eerste_gebruik_2.png` | [epd/first_use.md](pages/epd/first_use.md) | outdated | none |
-| `/screenshots/dossier_autoprot2.png` | [epd/measure/automatic_protocols.md](pages/epd/measure/automatic_protocols.md) | outdated | `spec/features/screenshots/epd_spec.rb:356-357` |
 | `/screenshots/epd/measure-measurement.png` | `epd/measure/measurements/index.mdx` | done | `scripts/screenshots/epd/measure/measurements/index` |
 | `/screenshots/epd/measure-nonresponse.png` | `epd/measure/measurements/non-respons.mdx` | done | `scripts/screenshots/epd/measure/measurements/non-respons` |
 | `/screenshots/epd/measure-non-respons-tijdlijn.png` | `epd/measure/measurements/non-respons.mdx` | done | `scripts/screenshots/epd/measure/measurements/non-respons` |
@@ -80,7 +79,10 @@ otherwise names an old spec in `roqua`, which we no longer use (see `themes.md` 
 | `/screenshots/client_portal_manage_dossier.png` | [epd/client-portal-login.md](pages/epd/client-portal-login.md) | ok | none |
 | `/screenshots/client_portal_manage_login_1.png` | [epd/client-portal-login.md](pages/epd/client-portal-login.md) | ok | none |
 | `/screenshots/client_portal_navbar.png` | [epd/client-portal-login.md](pages/epd/client-portal-login.md) | ok | none |
-| `/screenshots/epd/measure-autoprotocol.png` | [epd/measure/automatic_protocols.md](pages/epd/measure/automatic_protocols.md) | ok | none |
+| `/screenshots/epd/measure-autoprotocol.png` | `epd/measure/automatic_protocols.mdx` | done | `scripts/screenshots/epd/measure/automatic_protocols` |
+| `/screenshots/epd/measure-automatic-protocols-starten.png` | `epd/measure/automatic_protocols.mdx` | done | `scripts/screenshots/epd/measure/automatic_protocols` |
+| `/screenshots/epd/measure-automatic-protocols-overzicht.png` | `epd/measure/automatic_protocols.mdx` | done | `scripts/screenshots/epd/measure/automatic_protocols` |
+| `/screenshots/epd/measure-automatic-protocols-lopend.png` | `epd/measure/automatic_protocols.mdx` | done | `scripts/screenshots/epd/measure/automatic_protocols` |
 | `/screenshots/epd/measure-page.png` | `epd/measure/index.mdx` | done | `scripts/screenshots/epd/measure/index` |
 | `/screenshots/epd/measure-zoeken.png` | `epd/measure/index.mdx` | done | `scripts/screenshots/epd/measure/index` |
 | `/screenshots/epd/measure-direct-invullen.png` | `epd/measure/measurements/direct-invullen.mdx` | done | `scripts/screenshots/epd/measure/measurements/direct-invullen` |
