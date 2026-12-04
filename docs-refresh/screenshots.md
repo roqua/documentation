@@ -12,8 +12,10 @@ nothing will tell us when they stop matching.
 ## Referenced images
 
 Aggregated from the Screenshots tables in `pages/`. The page file has the evidence for each verdict.
+"done" means the image is made by a script in `scripts/screenshots/`. The Generator column
+otherwise names an old spec in `roqua`, which we no longer use (see `themes.md` D1).
 
-| Image | Page | Verdict | Generator spec |
+| Image | Page | Verdict | Generator |
 | --- | --- | --- | --- |
 | `/screenshots/dataexport.png` | [admin/data_exports.md](pages/admin/data_exports.md) | outdated | `spec/features/screenshots/admin_spec.rb` |
 | `gegevens-wijzigen.png` (relative) | [admin/dossiers.md](pages/admin/dossiers.md) | outdated | none |
@@ -85,7 +87,8 @@ Aggregated from the Screenshots tables in `pages/`. The page file has the eviden
 | `/screenshots/epd/measure-page.png` | [epd/measure/index.md](pages/epd/measure/index.md) | ok | none |
 | `/screenshots/epd/measure-direct-invullen.png` | [epd/measure/measurements/direct-invullen.md](pages/epd/measure/measurements/direct-invullen.md) | ok | none |
 | `/screenshots/epd/measure-professional.png` | [epd/measure/measurements/index.md](pages/epd/measure/measurements/index.md) | ok | none |
-| `/screenshots/epd/measure-klaarzetten.png` | [epd/measure/measurements/klaarzetten.md](pages/epd/measure/measurements/klaarzetten.md) | ok | none |
+| `/screenshots/epd/measure-klaarzetten-kiezen.png` | `epd/measure/measurements/klaarzetten.mdx` | done | `scripts/screenshots/epd/measure/measurements/klaarzetten` |
+| `/screenshots/epd/measure-klaarzetten.png` | `epd/measure/measurements/klaarzetten.mdx` | done | `scripts/screenshots/epd/measure/measurements/klaarzetten` |
 | `/screenshots/epd/notifications-create1.png` | [epd/measure/notifications.md](pages/epd/measure/notifications.md) | ok | none |
 | `/screenshots/epd/notifications-create2.png` | [epd/measure/notifications.md](pages/epd/measure/notifications.md) | ok | none |
 | `/screenshots/epd/notifications-create3.png` | [epd/measure/notifications.md](pages/epd/measure/notifications.md) | ok | none |
