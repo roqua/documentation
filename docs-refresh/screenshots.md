@@ -82,7 +82,8 @@ otherwise names an old spec in `roqua`, which we no longer use (see `themes.md` 
 | `/screenshots/epd/measure-autoprotocol.png` | [epd/measure/automatic_protocols.md](pages/epd/measure/automatic_protocols.md) | ok | none |
 | `/screenshots/epd/measure-page.png` | `epd/measure/index.mdx` | done | `scripts/screenshots/epd/measure/index` |
 | `/screenshots/epd/measure-zoeken.png` | `epd/measure/index.mdx` | done | `scripts/screenshots/epd/measure/index` |
-| `/screenshots/epd/measure-direct-invullen.png` | [epd/measure/measurements/direct-invullen.md](pages/epd/measure/measurements/direct-invullen.md) | ok | none |
+| `/screenshots/epd/measure-direct-invullen.png` | `epd/measure/measurements/direct-invullen.mdx` | done | `scripts/screenshots/epd/measure/measurements/direct-invullen` |
+| `/screenshots/epd/measure-direct-invullen-toch-opslaan.png` | `epd/measure/measurements/direct-invullen.mdx` | done | `scripts/screenshots/epd/measure/measurements/direct-invullen` |
 | `/screenshots/epd/measure-professional.png` | `epd/measure/measurements/index.mdx` | done | `scripts/screenshots/epd/measure/measurements/index` |
 | `/screenshots/epd/measure-klaarzetten-kiezen.png` | `epd/measure/measurements/klaarzetten.mdx` | done | `scripts/screenshots/epd/measure/measurements/klaarzetten` |
 | `/screenshots/epd/measure-klaarzetten.png` | `epd/measure/measurements/klaarzetten.mdx` | done | `scripts/screenshots/epd/measure/measurements/klaarzetten` |

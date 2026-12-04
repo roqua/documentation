@@ -13,7 +13,7 @@ Paths in the Docs column are relative to `src/content/docs/docs/`.
 | "Invulbaar op eigen initiatief" | Overzicht section + "Eigen initiatief toestaan" in the fill-out wizard | covered: `features/self-initiables.mdx` | | The page's "Nog uit te zoeken" list can now be answered: the switch is the "Eigen initiatief" checkbox on the meting form in Admin (`show_self_initiable_ui`). |
 | "Nieuwe meting" (search/filter protocols, measurements, questionnaires) | Button in the header (also Ctrl/Cmd+M); Menu > "Vragenlijsten" opens it filtered on measurements | covered: `epd/measure/index.mdx` | | |
 | "Klaarzetten…" | Nieuwe meting > meting > Klaarzetten | covered: `epd/measure/measurements/klaarzetten.mdx` | | |
-| "Direct invullen" (interview / overnemen van papier) | Nieuwe meting > meting > Direct invullen | covered: `epd/measure/measurements/direct-invullen.mdx` | | Paper date can no longer be in the future (2026-08-21). |
+| "Direct invullen" (interview / overnemen van papier) | Nieuwe meting > meting > Direct invullen | covered: `epd/measure/measurements/direct-invullen.mdx` | | |
 | "Non-respons" (create, and view/edit an existing one from the timeline) | Fill-out wizard; timeline item | partly: `epd/measure/measurements/non-respons.mdx` | low | Only creation is described. |
 | "Auto-Protocollen" page (active, "Afgelopen en gestopte automatische protocollen", "Nieuw automatisch protocol starten", detail page) | Menu > Data verzamelen > Auto-Protocollen | partly: `epd/measure/automatic_protocols.mdx` | high | Only start/stop from Nieuwe meting is described. Missing: the menu page, the detail page (respondent, template, "Personalisaties"), the new detail page with timeline (2026-10-08), "Meetmomenten" for fixed schedules (2026-11-23). |
 | "Uitnodigingsbrieven" (create) | Menu > Data verzamelen > Uitnodigingsbrieven | covered: `epd/measure/notifications.mdx` | | |
@@ -133,7 +133,6 @@ Paths in the Docs column are relative to `src/content/docs/docs/`.
 - `2026-05-06-notificatietemplates-en-rechten.md`: template editor with SMS preview and history; assign only rights you hold → `admin/rom_config/invitation_templates.mdx`, `admin/users.mdx`
 - `2026-07-12-voornaamwoorden-instelbaar-patienten.md`: pronouns per patient → `epd/client-data.mdx`
 - `2026-08-18-niet-bezorgde-notificatie-zichtbaar.md` and `2026-08-18-verzendpogingen-notificaties.md`: delivery status on notifications → `epd/measure/notifications.mdx`
-- `2026-08-21-direct_response_in_past.md`: no future date for paper entry → `epd/measure/measurements/direct-invullen.mdx`
 - `2026-08-25-nieuwe-indeling-admin-navigatie.md`: new admin sidebar groups (Dossiers, ROM-config, Data, Integratie, Gebruikers, Organisatie) → docs sidebar structure under `admin/` (the "Overig" group no longer exists)
 - `2026-08-26-dossierbronnen-admin.md`: "Dossierbronnen" → new page under `admin/integration/`
 - `2026-08-28-oru-koppeling-pagina.md`: ORU settings moved to "ORU-koppeling" → move section out of `admin/settings.mdx` into a new integration page
