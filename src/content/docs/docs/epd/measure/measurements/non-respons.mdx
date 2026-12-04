@@ -6,8 +6,90 @@ sidebar:
 
 import Screenshot from "@components/Screenshot.astro";
 
-Soms worden klaargezette vragenlijsten niet ingevuld door een patiënt of wordt hij of zij niet benaderd voor een ROM meting. De redenen voor deze non-respons kunnen geregistreerd worden in RoQua. Ze komen dan in de data-export terecht.
+Met een non-respons leg je vast dat een meting niet doorgaat, en waarom. Zonder
+registratie is een ontbrekende meting in de ROM-data een gat zonder uitleg. Met een
+reden kan wie de data analyseert zien of de cliënt niet benaderd is, of wel benaderd
+maar niet heeft ingevuld.
+
+## Welke route je kiest
+
+RoQua kent twee groepen redenen, en de route bepaalt welke groep je krijgt:
+
+* **De cliënt is niet benaderd.** De lijsten staan nog niet klaar en gaan ook niet
+  klaargezet worden, bijvoorbeeld omdat de behandeling eerder is gestopt. Gebruik dan
+  de knop "Non-Respons" bij de meting, zoals hieronder beschreven. Je kiest uit de
+  redenen bij "Patiënt is niet benaderd voor de ROM meting, omdat:".
+* **De cliënt is wel benaderd, maar vult niet in.** De lijsten staan al klaar. Verwijder
+  ze dan bij [Klaargezette vragenlijsten beheren](/docs/epd/overview/pending-responses)
+  en kies daar een reden bij "Patiënt is wel benaderd voor de ROM meting, maar:".
+
+:::caution
+Verwijder je klaargezette lijsten met "Geen reden registreren", dan verdwijnen ze ook
+uit de data-export. Er blijft dan niets over waaruit blijkt dat de meting gepland was.
+:::
+
+## Non-respons registreren
+
+Kies via "Nieuwe meting" de meting, ga naar het tabblad van de respondent, vink de
+vragenlijsten aan die niet worden afgenomen en klik op "Non-Respons".
 
 <Screenshot src="/screenshots/epd/measure-nonresponse.png" />
 
-Selecteer de reden voor non-respons en klik op "Non-respons aanmaken". Wanneer de non-respons gaat over een meting uit het verleden, kan de datum van non-respons opgegeven worden onder het kopje "Datum Meting".
+Kies een reden. Dat is verplicht. Past geen van de redenen, kies dan "Andere reden,
+namelijk:" en schrijf de reden bij "Toelichting overige reden". Dat veld kun je alleen
+invullen als je die laatste optie hebt gekozen.
+
+Bij "Datum meting" vul je in wanneer de meting had moeten plaatsvinden. Dat is
+standaard vandaag. Registreer je achteraf een non-respons voor bijvoorbeeld de
+eindmeting van vorige maand, kies dan de datum van die eindmeting. De non-respons komt
+op die datum in de tijdlijn van het dossier en in de data-export.
+
+Klik op "Non-respons aanmaken". Je komt terug op het
+[overzicht](/docs/epd/overview/) van het dossier, waar de non-respons onder
+"Recente activiteiten" staat.
+
+Deze route laat lijsten die al klaarstaan met rust. Staat dezelfde vragenlijst al klaar
+voor de respondent, dan blijft die invulbaar. Is de cliënt dus al benaderd, gebruik dan
+de andere route en verwijder de klaargezette lijsten met een reden.
+
+## Wat RoQua zelf registreert
+
+Soms maakt RoQua de non-respons zelf aan:
+
+* **Een klaargezette lijst verloopt.** Is een lijst niet ingevuld voordat hij verloopt,
+  dan registreert RoQua zo'n zes uur later een non-respons met de reden "Patiënt
+  retourneert meetinstrument niet.". Weet je een betere reden, pas hem dan aan (zie
+  hieronder).
+* **De cliënt is overleden.** Haalt RoQua de cliëntgegevens uit het EPD van je
+  organisatie, en staat daarin dat de cliënt is overleden, dan krijgen alle
+  klaargezette lijsten een non-respons met de reden "De behandeling niet regulier is
+  afgerond vanwege overlijden van de patiënt.". Automatische protocollen stoppen dan
+  ook.
+
+## Achteraf bekijken, wijzigen of verwijderen
+
+Elke non-respons staat op het overzicht van het dossier, onder "Recente activiteiten",
+met de vragenlijsten waar hij over gaat.
+
+<Screenshot src="/screenshots/epd/measure-non-respons-tijdlijn.png" />
+
+Met "Openen" zie je de reden en de datum. Daar kun je een andere reden kiezen en op
+"Wijzigingen opslaan" klikken. Je kunt alleen kiezen uit dezelfde groep: een
+non-respons van een cliënt die niet benaderd is, kun je niet veranderen in een van een
+cliënt die wel benaderd is. Verwijder hem dan en registreer hem opnieuw via de juiste
+route. De datum kun je alleen aanpassen bij een non-respons uit de groep "niet
+benaderd".
+
+Op die pagina staat ook "Verwijderen". Daarmee haal je de non-respons weg. De
+vragenlijsten komen daarmee niet opnieuw klaar te staan.
+
+## Wat er in de data komt
+
+In de [data-export](/docs/admin/data_exports) staan alle non-responsen samen in een
+apart bestand (`nonrespons/nonrespons.json`), met de datum, de reden en de toelichting. De
+code van de reden staat in `reason_code`, bijvoorbeeld `09` voor "De behandeling niet
+regulier is afgerond.".
+
+In de export van elke vragenlijst waar de non-respons over gaat, staat een regel
+zonder antwoorden. In de kolom `<vragenlijst>_non_response` staat het nummer van de
+non-respons, zodat je de regel aan de reden kunt koppelen.
