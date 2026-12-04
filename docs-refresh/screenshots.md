@@ -58,9 +58,7 @@ otherwise names an old spec in `roqua`, which we no longer use (see `themes.md` 
 | `/screenshots/eerste_gebruik_1.png` | [epd/first_use.md](pages/epd/first_use.md) | outdated | none |
 | `/screenshots/eerste_gebruik_2.png` | [epd/first_use.md](pages/epd/first_use.md) | outdated | none |
 | `/screenshots/dossier_autoprot2.png` | [epd/measure/automatic_protocols.md](pages/epd/measure/automatic_protocols.md) | outdated | `spec/features/screenshots/epd_spec.rb:356-357` |
-| `/screenshots/epd/measure-measurement.png` | [epd/measure/measurements/index.md](pages/epd/measure/measurements/index.md) | outdated | none |
-| `/screenshots/epd/measure-professional-controls.png` | [epd/measure/measurements/index.md](pages/epd/measure/measurements/index.md) | outdated | none |
-| `/screenshots/epd/measure-respondent-controls.png` | [epd/measure/measurements/index.md](pages/epd/measure/measurements/index.md) | outdated | none |
+| `/screenshots/epd/measure-measurement.png` | `epd/measure/measurements/index.mdx` | done | `scripts/screenshots/epd/measure/measurements/index` |
 | `/screenshots/epd/measure-nonresponse.png` | [epd/measure/measurements/non-respons.md](pages/epd/measure/measurements/non-respons.md) | outdated | none |
 | `/screenshots/outcome2.png` | [epd/outcome.md](pages/epd/outcome.md) | outdated | `spec/features/screenshots/epd_spec.rb` (scenario 'outcome', `outcome2`) |
 | `/screenshots/outcome3.png` | [epd/outcome.md](pages/epd/outcome.md) | outdated | `spec/features/screenshots/epd_spec.rb` (`outcome3`) |
@@ -85,7 +83,7 @@ otherwise names an old spec in `roqua`, which we no longer use (see `themes.md` 
 | `/screenshots/epd/measure-page.png` | `epd/measure/index.mdx` | done | `scripts/screenshots/epd/measure/index` |
 | `/screenshots/epd/measure-zoeken.png` | `epd/measure/index.mdx` | done | `scripts/screenshots/epd/measure/index` |
 | `/screenshots/epd/measure-direct-invullen.png` | [epd/measure/measurements/direct-invullen.md](pages/epd/measure/measurements/direct-invullen.md) | ok | none |
-| `/screenshots/epd/measure-professional.png` | [epd/measure/measurements/index.md](pages/epd/measure/measurements/index.md) | ok | none |
+| `/screenshots/epd/measure-professional.png` | `epd/measure/measurements/index.mdx` | done | `scripts/screenshots/epd/measure/measurements/index` |
 | `/screenshots/epd/measure-klaarzetten-kiezen.png` | `epd/measure/measurements/klaarzetten.mdx` | done | `scripts/screenshots/epd/measure/measurements/klaarzetten` |
 | `/screenshots/epd/measure-klaarzetten.png` | `epd/measure/measurements/klaarzetten.mdx` | done | `scripts/screenshots/epd/measure/measurements/klaarzetten` |
 | `/screenshots/epd/notifications-create1.png` | [epd/measure/notifications.md](pages/epd/measure/notifications.md) | ok | none |

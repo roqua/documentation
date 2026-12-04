@@ -119,7 +119,6 @@ Paths in the Docs column are relative to `src/content/docs/docs/`.
 ## Release notes not reflected in the docs
 
 - `2024-03-11-kenmerken-export-en-protocollen-menu.md`: custom "kenmerk" on protocols, measurements and notification templates → `admin/rom_config/protocols.mdx`
-- `2024-10-31-nieuwe-layout-en-protocolbescherming.md`: new layout for klaarzetten/invullen → screenshots in `epd/measure/measurements/*`
 - `2025-02-06-verbergen-metingen-petra-app.md`: questionnaires are hidden, not deleted, when removed from a meting → `admin/rom_config/protocols.mdx`
 - `2025-02-25-taal-wisselen-protocollen-filteren.md`: language switch in the EPD menu; protocol filter in Admin → new short section in an EPD page; `admin/rom_config/protocols.mdx`
 - `2025-03-24-nieuwe-timeline-en-vragenlijstengine.md`: SQLite export gets its own menu item; "Aangevraagde Exportbestanden" page → `admin/data_exports.mdx` or new page
