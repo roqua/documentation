@@ -11,7 +11,7 @@ Paths in the Docs column are relative to `src/content/docs/docs/`.
 | "Overzicht" (timeline: "Aankomende vragenlijsten", "Actieve automatische protocollen", "Recente activiteiten") | Menu > Overzicht, or the logo | covered: `epd/overview/index.mdx` | | |
 | "Klaargezette vragenlijsten beheren" | Overzicht > "Aankomende vragenlijsten" > "Aanpassen" | covered: `epd/overview/pending-responses.mdx` | | |
 | "Invulbaar op eigen initiatief" | Overzicht section + "Eigen initiatief toestaan" in the fill-out wizard | covered: `features/self-initiables.mdx` | | The page's "Nog uit te zoeken" list can now be answered: the switch is the "Eigen initiatief" checkbox on the meting form in Admin (`show_self_initiable_ui`). |
-| "Nieuwe meting" (search/filter protocols, measurements, questionnaires) | Button in the header (also Ctrl/Cmd+M); Menu > "Vragenlijsten" opens it filtered on measurements | covered: `epd/measure/index.mdx` | | Text still says "Automatische protocollen: TODO". |
+| "Nieuwe meting" (search/filter protocols, measurements, questionnaires) | Button in the header (also Ctrl/Cmd+M); Menu > "Vragenlijsten" opens it filtered on measurements | covered: `epd/measure/index.mdx` | | |
 | "Klaarzetten…" | Nieuwe meting > meting > Klaarzetten | covered: `epd/measure/measurements/klaarzetten.mdx` | | |
 | "Direct invullen" (interview / overnemen van papier) | Nieuwe meting > meting > Direct invullen | covered: `epd/measure/measurements/direct-invullen.mdx` | | Paper date can no longer be in the future (2026-08-21). |
 | "Non-respons" (create, and view/edit an existing one from the timeline) | Fill-out wizard; timeline item | partly: `epd/measure/measurements/non-respons.mdx` | low | Only creation is described. |

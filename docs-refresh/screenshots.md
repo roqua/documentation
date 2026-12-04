@@ -82,9 +82,8 @@ otherwise names an old spec in `roqua`, which we no longer use (see `themes.md` 
 | `/screenshots/client_portal_manage_login_1.png` | [epd/client-portal-login.md](pages/epd/client-portal-login.md) | ok | none |
 | `/screenshots/client_portal_navbar.png` | [epd/client-portal-login.md](pages/epd/client-portal-login.md) | ok | none |
 | `/screenshots/epd/measure-autoprotocol.png` | [epd/measure/automatic_protocols.md](pages/epd/measure/automatic_protocols.md) | ok | none |
-| `/icons/star-icon.png` | [epd/measure/index.md](pages/epd/measure/index.md) | ok | none |
-| `/screenshots/epd/measure-filters.png` | [epd/measure/index.md](pages/epd/measure/index.md) | ok | none |
-| `/screenshots/epd/measure-page.png` | [epd/measure/index.md](pages/epd/measure/index.md) | ok | none |
+| `/screenshots/epd/measure-page.png` | `epd/measure/index.mdx` | done | `scripts/screenshots/epd/measure/index` |
+| `/screenshots/epd/measure-zoeken.png` | `epd/measure/index.mdx` | done | `scripts/screenshots/epd/measure/index` |
 | `/screenshots/epd/measure-direct-invullen.png` | [epd/measure/measurements/direct-invullen.md](pages/epd/measure/measurements/direct-invullen.md) | ok | none |
 | `/screenshots/epd/measure-professional.png` | [epd/measure/measurements/index.md](pages/epd/measure/measurements/index.md) | ok | none |
 | `/screenshots/epd/measure-klaarzetten-kiezen.png` | `epd/measure/measurements/klaarzetten.mdx` | done | `scripts/screenshots/epd/measure/measurements/klaarzetten` |
