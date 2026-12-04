@@ -1,23 +1,182 @@
 ---
-title: Auto-protocols
+title: Automatic protocols
 sidebar:
   order: 2030200
 ---
 
 import Screenshot from "@components/Screenshot.astro";
 
-In addition to manual measurements, a protocol can also contain auto-protocols.
+An automatic protocol prepares questionnaires for a respondent on a fixed schedule, for
+example every three months or every day. You start it once. After that RoQua prepares
+each measurement itself, sends the invitations and reminders, and stops after the last
+measurement.
+
+An automatic protocol fits when the same questionnaires need to come back at fixed
+times, such as for ROM during treatment or for a diary. If you want questionnaires filled
+in once, or at moments you choose yourself, use
+[Prepare](/en/docs/epd/measure/measurements/klaarzetten).
+
+Your ROM coordinator sets up which automatic protocols exist, how often they measure and
+which questionnaires they contain. When starting one, you can only adjust a few things
+for this respondent.
+
+## How an automatic protocol runs
+
+* **RoQua prepares each measurement itself.** On the day of a measurement the
+  questionnaires appear on the [overview](/en/docs/epd/overview/) under "Upcoming
+  questionnaires". They become fillable at the same time of day as the starting moment,
+  or for a diary at the set measurement times. Some protocols prepare all measurements at
+  once. You then see them all there, each with the date it becomes fillable.
+* **The respondent gets an invitation.** It goes out when the questionnaires become
+  fillable. If the protocol has reminders, a reminder follows after a fixed period, but
+  only if something is still open by then.
+* **Questionnaires that aren't filled in expire.** After the period at "Prepared
+  questionnaires expire after" the respondent can no longer fill them in.
+* **The protocol stops by itself.** It stops after the number of measurements you chose
+  when starting it. You can also stop it earlier, and the respondent can sometimes
+  unsubscribe themselves. See [Stopping](#stopping).
+
+An automatic protocol can also start by itself, for example after the client has filled
+in a particular questionnaire. Your ROM coordinator sets that up in the
+[protocol](/en/docs/admin/rom_config/protocols).
+
+## Starting
+
+Click "New measurement" and expand the protocol. Automatic protocols have a calendar
+icon. Manual measurements have a clipboard icon. Click the automatic protocol you want
+to start.
 
 <Screenshot src="/screenshots/epd/measure-autoprotocol.png" />
 
-Select the auto-protocol to which you want to subscribe the patient.
+You can also start one through "Menu" → "Auto protocols". There, "Protocols that can be
+started" lists for each respondent in the dossier which automatic protocols you can
+still start, with a "Start" button.
 
-## Start
+If several respondents in the dossier qualify for this protocol, RoQua first asks "For
+whom do you want to start this automatic protocol?". If there's only one, you go
+straight to the form.
 
-Set the moment when the protocol should come into effect and click "Start automatic protocol".
+<Screenshot src="/screenshots/epd/measure-automatic-protocols-starten.png" />
 
-<Screenshot src="/screenshots/dossier_autoprot2.png" />
+### Questionnaires
 
-The patient is now subscribed to the auto-protocol. The subscription can be canceled at any time by clicking "Stop automatic protocol". On the overview page all active auto-protocols are listed, and from there you can easily return to the settings page and the stop button.
+Here you see which questionnaires the respondent gets at each measurement. If the
+protocol has several kinds of measurement, they're listed one below the other.
 
-When the subscription to an auto-protocol starts measuring on the same day, the associated questionnaires also immediately appear in the list of prepared questionnaires at the top of the timeline and an invitation is sent immediately.
+### Notifications
+
+"To be filled out by" shows which respondent you're starting the protocol for. Below
+that is the email address the invitations go to. If the protocol also sends text
+messages, there's a mobile number too.
+
+If you change the email address here, RoQua saves the new address in the dossier. It
+then applies to everything RoQua sends to this respondent, not just to this protocol.
+Sometimes you can't change the address here, for example when it comes from your EPD.
+
+If RoQua doesn't know a valid email address, the field is empty. If you can't change
+the address here, there's a warning with the respondent's login code. If you start the
+protocol without an email address, it does run, but the respondent gets no invitations.
+You then have to pass on the login code yourself, and the respondent has to remember
+when something is ready.
+
+### Frequency and moment
+
+"Interval" and "Prepared questionnaires expire after" come from the protocol. You can't
+change them here.
+
+At "Starting moment" you choose when the first measurement is ready. If it's set to now,
+RoQua prepares the first questionnaires straight away and the invitation goes out
+immediately. If you choose a later time today, the questionnaires are already on the
+overview, but the respondent can only fill them in from that time. If you choose a later
+day, RoQua prepares the first questionnaires on that day. The following measurements
+become fillable at the same time of day.
+
+A protocol that prepares all measurements at once does so as soon as you start it, even
+if you choose a later day. The questionnaires then only become fillable on their own
+date.
+
+At "Number of measurement moments" you set how often there's a measurement, and with it
+how long the protocol runs. Next to it you see the date of the last measurement. Check
+that it fits how long treatment is expected to last. The protocol doesn't stop by itself
+if treatment ends earlier.
+
+Not every protocol has the same fields:
+
+* A protocol that measures at fixed moments, for example at the start and after a year,
+  shows under "Measurement moments" on which days after the start there's a measurement.
+* A diary protocol asks for "Number of measurement days" and the times at which it
+  measures.
+
+### Personalize the questions
+
+This block only appears if the questionnaires have something to adjust. Here you choose,
+for example, which parts the respondent sees. What you choose applies to all
+measurements of this protocol. Some protocols also have texts you fill in that come back
+in the questions, under "Interpretation template texts".
+
+### Invite
+
+At "E-mail template invitation" you choose the text of the invitations and reminders.
+Each template shows in brackets which protocol it belongs to. Templates without a
+protocol name are general. Next to the form you see a preview of the invitation and the
+reminder. If your ROM coordinator linked a fixed template to this automatic protocol,
+that's the only choice.
+
+Then click "Start automatic protocol".
+
+## Viewing a running protocol
+
+On the dossier [overview](/en/docs/epd/overview/), running protocols are listed under
+"Active automatic protocols", with their start and end date.
+
+<Screenshot src="/screenshots/epd/measure-automatic-protocols-overzicht.png" />
+
+"Settings" opens the protocol's page, with the settings it was started with. At the top
+right is "Try the new version of this page". That new version also shows a timeline: per
+measurement which questionnaires were prepared, which were filled in or expired, and
+when the invitations and reminders were sent. So that's where you see whether the
+respondent is taking part.
+
+<Screenshot src="/screenshots/epd/measure-automatic-protocols-lopend.png" />
+
+## Stopping
+
+Stop a protocol when the measurements are no longer needed, for example because
+treatment ended early. On the protocol's page click "Stop automatic protocol", or in the
+new version "Stop...".
+
+:::caution
+After stopping, RoQua prepares no new questionnaires. RoQua also removes this
+protocol's questionnaires that are ready now and haven't been filled in yet. If the
+respondent already got an invitation for them, they're gone when the respondent logs in.
+:::
+
+A protocol also stops without you doing anything:
+
+* **After the last measurement.** Questionnaires that are still open stay fillable until
+  they expire.
+* **When the respondent stops it.** In the client portal the respondent can stop a
+  protocol with "Stop dit protocol" (the portal shows this in Dutch only). RoQua emails
+  that to the address your ROM coordinator set for this in the protocol, or otherwise to
+  whoever started the protocol. In research, the invitation sometimes also has an
+  unsubscribe link. With that link the respondent stops all running automatic protocols
+  in the dossier at once.
+* **When the client has died**, and your EPD reports that.
+
+Some protocols prepare one last measurement when stopped, for example a final
+measurement. That only happens if the respondent filled in something earlier in this
+protocol. Those last questionnaires stay fillable for a week.
+
+When a protocol stopped, and usually why, is shown on the overview under "Recent
+activities".
+
+## Good to know
+
+* **The same protocol can only run once at a time** for the same respondent. If you want
+  to start it again, for example with a different number of measurements, stop the
+  running one first.
+* **You can't start the protocol without an invitation template.** RoQua then says "No
+  invitation template for this protocol has yet been defined". Your ROM coordinator can
+  create one in [Invitation templates](/en/docs/admin/rom_config/invitation_templates).
+* **"This protocol has some issues"** means something is wrong in the protocol's
+  settings. Ask your ROM coordinator to check them before you start it.

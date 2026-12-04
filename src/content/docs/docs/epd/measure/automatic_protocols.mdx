@@ -1,23 +1,184 @@
 ---
-title: Auto-protocollen
+title: Automatische protocollen
 sidebar:
   order: 2030200
 ---
 
 import Screenshot from "@components/Screenshot.astro";
 
-Naast handmatige metingen staan kan een protocol ook auto-protocollen bevatten.
+Een automatisch protocol zet vragenlijsten voor een respondent klaar volgens een vast
+schema, bijvoorbeeld elke drie maanden of elke dag. Je start het één keer. Daarna zet
+RoQua elke meting zelf klaar, stuurt de uitnodigingen en herinneringen, en stopt na de
+laatste meting.
 
-<Screenshot src="/screenshots/epd/measure-autoprotocol.png" />
+Een automatisch protocol past als dezelfde lijsten op vaste momenten terug moeten komen,
+zoals bij ROM tijdens een behandeling of bij een dagboek. Wil je één keer vragenlijsten
+laten invullen, of op momenten die je zelf kiest, gebruik dan
+[Klaarzetten](/docs/epd/measure/measurements/klaarzetten).
 
-Selecteer het auto-protocol waarop je de patiënt wilt abonneren.
+Welke automatische protocollen er zijn, hoe vaak ze meten en welke lijsten erin zitten,
+stelt je ROM-coördinator in. Bij het starten kun je alleen enkele dingen voor deze
+respondent aanpassen.
+
+## Zo verloopt een automatisch protocol
+
+* **RoQua zet elke meting zelf klaar.** Op de dag van een meting komen de lijsten op
+  het [overzicht](/docs/epd/overview/) onder "Aankomende vragenlijsten". Ze worden
+  invulbaar op hetzelfde tijdstip van de dag als het startmoment, of bij een dagboek op
+  de ingestelde meettijden. Sommige protocollen zetten alle metingen in één keer klaar.
+  Dan zie je ze daar allemaal staan, elk met de datum waarop hij invulbaar wordt.
+* **De respondent krijgt een uitnodiging.** Die gaat uit op het moment dat de lijsten
+  invulbaar worden. Heeft het protocol herinneringen, dan volgt na een vaste termijn een
+  herinnering, maar alleen als er dan nog iets openstaat.
+* **Niet ingevulde lijsten verlopen.** Na de termijn bij "Klaargezette lijsten verlopen
+  na" kan de respondent ze niet meer invullen.
+* **Het protocol stopt vanzelf.** Na het aantal metingen dat je bij het starten
+  hebt gekozen, stopt het protocol. Je kunt het ook eerder stoppen, en de respondent
+  kan zich soms zelf afmelden. Zie [Stoppen](#stoppen).
+
+Een automatisch protocol kan ook vanzelf starten, bijvoorbeeld nadat de cliënt een
+bepaalde vragenlijst heeft ingevuld. Dat stelt je ROM-coördinator in bij het
+[protocol](/docs/admin/rom_config/protocols).
 
 ## Starten
 
-Stel het moment in waarop het protocol in werking moet treden en klik op "Start automatisch protocol".
+Klik op "Nieuwe meting" en klap het protocol open. Automatische protocollen hebben een
+kalendericoon. Handmatige metingen hebben een klembordicoon. Klik op het automatische
+protocol dat je wilt starten.
 
-<Screenshot src="/screenshots/dossier_autoprot2.png" />
+<Screenshot src="/screenshots/epd/measure-autoprotocol.png" />
 
-De patiënt is nu geabonneerd op het auto-protocol. De abonnering kan ten alle tijde opgeheven worden door op "Stop automatisch protocol" te klikken. Op de overzichtspagina staan alle actieve auto-protocollen, en vanuit daar kun je makkelijk terugkomen op de pagina met instellingen en de stop-knop.
+Je kunt ook via "Menu" → "Auto-Protocollen" starten. Daar staat onder "Protocollen die
+gestart kunnen worden" per respondent in het dossier welke automatische protocollen je
+nog kunt starten, met een knop "Starten".
 
-Wanneer het abonnement op een auto-protocol op dezelfde dag begint met meten, verschijnen de bijbehorende vragenlijsten ook meteen in het lijstje van klaargezette vragenlijsten bovenaan de timeline en gaat er meteen een uitnodiging de deur uit.
+Komen er in het dossier meerdere respondenten voor dit protocol in aanmerking, dan vraagt
+RoQua eerst "Voor wie wil je dit auto protocol starten?". Is er maar één, dan kom je
+meteen op het formulier.
+
+<Screenshot src="/screenshots/epd/measure-automatic-protocols-starten.png" />
+
+### Vragenlijsten
+
+Hier zie je welke lijsten de respondent bij elke meting krijgt. Heeft het protocol
+meerdere soorten metingen, dan staan ze per meting onder elkaar.
+
+### Notificaties
+
+"In te vullen door" laat zien voor welke respondent je het protocol start. Daaronder
+staat het e-mailadres waar de uitnodigingen heen gaan. Stuurt het protocol ook sms'jes,
+dan staat er ook een mobiel nummer.
+
+Als je het e-mailadres hier aanpast, slaat RoQua het nieuwe adres op in het dossier. Het
+geldt dan voor alles wat RoQua naar deze respondent stuurt, niet alleen voor dit
+protocol. Soms kun je het adres hier niet wijzigen, bijvoorbeeld als het uit jullie EPD
+komt.
+
+Kent RoQua geen geldig e-mailadres, dan is het veld leeg. Kun je het adres hier niet
+aanpassen, dan staat er een waarschuwing met de inlogcode van de respondent. Start je
+het protocol zonder e-mailadres, dan loopt het wel, maar krijgt de respondent geen
+uitnodigingen. Je moet de inlogcode dan zelf doorgeven, en de respondent moet zelf
+onthouden wanneer er iets klaarstaat.
+
+### Frequentie en moment
+
+"Interval" en "Klaargezette lijsten verlopen na" komen uit het protocol. Die kun je hier
+niet aanpassen.
+
+Bij "Startmoment" kies je wanneer de eerste meting klaarstaat. Staat het op nu, dan zet
+RoQua de eerste lijsten meteen klaar en gaat de uitnodiging direct de deur uit. Kies je
+een later tijdstip vandaag, dan staan de lijsten al op het overzicht, maar kan de
+respondent ze pas vanaf dat tijdstip invullen. Kies je een latere dag, dan zet RoQua de
+eerste lijsten op die dag klaar. De volgende metingen worden op hetzelfde tijdstip van
+de dag invulbaar.
+
+Een protocol dat alle metingen in één keer klaarzet, doet dat meteen bij het starten,
+ook als je een latere dag kiest. De lijsten worden dan pas op hun eigen datum
+invulbaar.
+
+Bij "Aantal meetmomenten" bepaal je hoe vaak er gemeten wordt, en daarmee hoe lang het
+protocol loopt. Ernaast zie je de datum van de laatste meting. Kijk of die past bij hoe
+lang de behandeling naar verwachting duurt. Het protocol stopt niet vanzelf als de
+behandeling eerder klaar is.
+
+Niet elk protocol heeft dezelfde velden:
+
+* Een protocol dat op vaste momenten meet, bijvoorbeeld bij de start en na een jaar, toont
+  onder "Meetmomenten" op welke dagen na de start er een meting komt.
+* Een dagboekprotocol vraagt om "Aantal meetdagen" en de tijden waarop er gemeten wordt.
+
+### Personaliseer de vragen
+
+Dit blok verschijnt alleen als de vragenlijsten iets aanpasbaars hebben. Je kiest hier
+bijvoorbeeld welke onderdelen de respondent te zien krijgt. Wat je kiest, geldt voor alle
+metingen van dit protocol. Bij sommige protocollen vul je ook teksten in die in de vragen
+terugkomen, onder "Invulling templateteksten".
+
+### Uitnodigen
+
+Bij "E-mailtemplate uitnodiging" kies je de tekst van de uitnodigingen en herinneringen.
+Achter elke template staat tussen haakjes bij welk protocol hij hoort. Templates zonder
+protocolnaam zijn algemeen. Bij het formulier zie je een voorbeeld van de uitnodiging en
+de herinnering. Heeft je ROM-coördinator een vaste template aan dit automatische
+protocol gekoppeld, dan is dat de enige keuze.
+
+Klik daarna op "Start automatisch protocol".
+
+## Een lopend protocol bekijken
+
+Op het [overzicht](/docs/epd/overview/) van het dossier staan de lopende protocollen onder
+"Actieve automatische protocollen", met de start- en einddatum.
+
+<Screenshot src="/screenshots/epd/measure-automatic-protocols-overzicht.png" />
+
+"Instellingen" opent de pagina van het protocol, met de instellingen waarmee het is
+gestart. Rechtsboven staat "Probeer de nieuwe versie van deze pagina". Die nieuwe versie
+laat ook een tijdlijn zien: per meting welke lijsten zijn klaargezet, welke zijn
+ingevuld of verlopen, en wanneer de uitnodigingen en herinneringen zijn verstuurd. Daar
+zie je dus of de respondent meedoet.
+
+<Screenshot src="/screenshots/epd/measure-automatic-protocols-lopend.png" />
+
+## Stoppen
+
+Stop een protocol als de metingen niet meer nodig zijn, bijvoorbeeld omdat de behandeling
+eerder is afgesloten. Op de pagina van het protocol klik je op "Stop automatisch
+protocol", of in de nieuwe versie op "Stoppen...".
+
+:::caution
+Na het stoppen zet RoQua geen nieuwe lijsten meer klaar. RoQua haalt ook de lijsten van
+dit protocol weg die nu klaarstaan en nog niet zijn ingevuld. Heeft de respondent daar al
+een uitnodiging voor gekregen, dan staan ze er niet meer als de respondent inlogt.
+:::
+
+Een protocol stopt ook zonder dat je iets doet:
+
+* **Na de laatste meting.** Lijsten die dan nog openstaan, blijven invulbaar tot ze
+  verlopen.
+* **Als de respondent het stopt.** In het cliëntportaal kan de respondent een protocol
+  stoppen met "Stop dit protocol". RoQua mailt dat naar het adres dat je
+  ROM-coördinator daarvoor bij het protocol heeft ingesteld, of anders naar degene die
+  het protocol heeft gestart. Bij onderzoek staat er soms ook een afmeldlink in de
+  uitnodiging. Met die link stopt de respondent alle lopende automatische protocollen in
+  het dossier tegelijk.
+* **Als de cliënt is overleden**, en dat uit jullie EPD bekend is.
+
+Sommige protocollen zetten bij het stoppen nog één laatste meting klaar, bijvoorbeeld een
+eindmeting. Dat gebeurt alleen als de respondent eerder in dit protocol iets heeft
+ingevuld. Die laatste lijsten blijven een week invulbaar.
+
+Wanneer een protocol is gestopt, en meestal ook waarom, zie je op het overzicht onder
+"Recente activiteiten".
+
+## Goed om te weten
+
+* **Hetzelfde protocol kan maar één keer tegelijk lopen** voor dezelfde respondent. Wil je
+  het opnieuw starten, bijvoorbeeld met een ander aantal metingen, stop dan eerst het
+  lopende.
+* **Zonder uitnodigingstemplate kun je het protocol niet starten.** RoQua meldt dan
+  "Er is nog geen uitnodigingstemplate voor dit protocol gedefinieerd". Je
+  ROM-coördinator kan er een maken bij
+  [Uitnodigingstemplates](/docs/admin/rom_config/invitation_templates).
+* **"Dit protocol heeft enkele problemen"** betekent dat er iets niet klopt in de
+  instellingen van het protocol. Vraag je ROM-coördinator om ze na te kijken voordat je
+  het start.
