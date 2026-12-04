@@ -59,7 +59,8 @@ otherwise names an old spec in `roqua`, which we no longer use (see `themes.md` 
 | `/screenshots/eerste_gebruik_2.png` | [epd/first_use.md](pages/epd/first_use.md) | outdated | none |
 | `/screenshots/dossier_autoprot2.png` | [epd/measure/automatic_protocols.md](pages/epd/measure/automatic_protocols.md) | outdated | `spec/features/screenshots/epd_spec.rb:356-357` |
 | `/screenshots/epd/measure-measurement.png` | `epd/measure/measurements/index.mdx` | done | `scripts/screenshots/epd/measure/measurements/index` |
-| `/screenshots/epd/measure-nonresponse.png` | [epd/measure/measurements/non-respons.md](pages/epd/measure/measurements/non-respons.md) | outdated | none |
+| `/screenshots/epd/measure-nonresponse.png` | `epd/measure/measurements/non-respons.mdx` | done | `scripts/screenshots/epd/measure/measurements/non-respons` |
+| `/screenshots/epd/measure-non-respons-tijdlijn.png` | `epd/measure/measurements/non-respons.mdx` | done | `scripts/screenshots/epd/measure/measurements/non-respons` |
 | `/screenshots/outcome2.png` | [epd/outcome.md](pages/epd/outcome.md) | outdated | `spec/features/screenshots/epd_spec.rb` (scenario 'outcome', `outcome2`) |
 | `/screenshots/outcome3.png` | [epd/outcome.md](pages/epd/outcome.md) | outdated | `spec/features/screenshots/epd_spec.rb` (`outcome3`) |
 | `/screenshots/outcome4.png` | [epd/outcome.md](pages/epd/outcome.md) | outdated | `spec/features/screenshots/epd_spec.rb` (`outcome4`) |

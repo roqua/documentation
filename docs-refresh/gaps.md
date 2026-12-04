@@ -14,7 +14,7 @@ Paths in the Docs column are relative to `src/content/docs/docs/`.
 | "Nieuwe meting" (search/filter protocols, measurements, questionnaires) | Button in the header (also Ctrl/Cmd+M); Menu > "Vragenlijsten" opens it filtered on measurements | covered: `epd/measure/index.mdx` | | |
 | "Klaarzetten…" | Nieuwe meting > meting > Klaarzetten | covered: `epd/measure/measurements/klaarzetten.mdx` | | |
 | "Direct invullen" (interview / overnemen van papier) | Nieuwe meting > meting > Direct invullen | covered: `epd/measure/measurements/direct-invullen.mdx` | | |
-| "Non-respons" (create, and view/edit an existing one from the timeline) | Fill-out wizard; timeline item | partly: `epd/measure/measurements/non-respons.mdx` | low | Only creation is described. |
+| "Non-respons" (create, and view/edit an existing one from the timeline) | Fill-out wizard; timeline item | covered: `epd/measure/measurements/non-respons.mdx` | | |
 | "Auto-Protocollen" page (active, "Afgelopen en gestopte automatische protocollen", "Nieuw automatisch protocol starten", detail page) | Menu > Data verzamelen > Auto-Protocollen | partly: `epd/measure/automatic_protocols.mdx` | high | Only start/stop from Nieuwe meting is described. Missing: the menu page, the detail page (respondent, template, "Personalisaties"), the new detail page with timeline (2026-10-08), "Meetmomenten" for fixed schedules (2026-11-23). |
 | "Uitnodigingsbrieven" (create) | Menu > Data verzamelen > Uitnodigingsbrieven | covered: `epd/measure/notifications.mdx` | | |
 | Notification detail ("Notificatie details": delivery status, sent attempts, bounce reason) | Click a notification in the timeline | partly: `epd/measure/notifications.mdx` (step 4) | medium | Delivery status and attempts are new (2026-08-18). Clinicians will see "niet bezorgd" and need to know what to do. |
@@ -123,7 +123,6 @@ Paths in the Docs column are relative to `src/content/docs/docs/`.
 - `2025-02-25-taal-wisselen-protocollen-filteren.md`: language switch in the EPD menu; protocol filter in Admin → new short section in an EPD page; `admin/rom_config/protocols.mdx`
 - `2025-03-24-nieuwe-timeline-en-vragenlijstengine.md`: SQLite export gets its own menu item; "Aangevraagde Exportbestanden" page → `admin/data_exports.mdx` or new page
 - `2025-04-03-opties-zelf-invulbare-vragenlijsten.md`: self-initiable reminders, personalisation, end time → `features/self-initiables.mdx`
-- `2025-04-29-zoekfunctie-non-response-dossiergegevens.md`: viewing/editing non-response moved to the new app → `epd/measure/measurements/non-respons.mdx`
 - `2025-05-07-patient-eerst-openstaande-vragenlijsten.md`: patient shown first among pending questionnaires → `epd/overview/index.mdx`
 - `2025-06-04-infoblok-en-bulkacties.md`: regular admin users can run bulk actions → new page for bulk actions
 - `2025-07-30-nieuwe-metingen-indeling-verbeteringen.md`: e-mail to clinician when a questionnaire is completed; notification template per auto protocol; "always all free questionnaires" on a meting → `epd/first_use.mdx` (preferences), `admin/rom_config/protocols.mdx`
