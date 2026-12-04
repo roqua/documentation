@@ -6,15 +6,114 @@ sidebar:
 
 import Screenshot from "@components/Screenshot.astro";
 
+Preparing lets a respondent fill in questionnaires at a time that suits them, usually at
+home. You choose the questionnaires, RoQua prepares them, and the respondent fills them
+in through the link in an invitation or with their login code.
+
+Preparing isn't always the right choice:
+
+* Is the client sitting across from you, or has the questionnaire already been filled in
+  on paper? Use [Fill in now](/en/docs/epd/measure/measurements/direct-invullen).
+* Won't the questionnaire be filled in, for example because the client couldn't be
+  approached? Record a [non-response](/en/docs/epd/measure/measurements/non-respons).
+* Do the same questionnaires need to come back at fixed times? An
+  [automatic protocol](/en/docs/epd/measure/automatic_protocols) is easier.
+
+## Choosing questionnaires
+
+Choose the measurement through "New measurement", tick the questionnaires you want to
+prepare and click "Prepare…".
+
+<Screenshot src="/screenshots/epd/measure-klaarzetten-kiezen.png" />
+
+The "Most recent answer" column helps you decide whether a questionnaire is needed now.
+If it says "Recently", the questionnaire was filled in so recently that administering it
+again probably makes little sense. That's why such a questionnaire isn't ticked in
+advance. See [Recently completed questionnaires](/en/docs/features/recently-completed).
+
+## The form
+
 <Screenshot src="/screenshots/epd/measure-klaarzetten.png" />
 
-On the second screen you can specify additional options, such as sending an invitation/reminder and preparing for the future.
+### Questionnaires
+
+At the top are the questionnaires you chose. If there is something to set or check for a
+questionnaire, it's expanded. You may find:
+
+* "Personalizations": settings that determine what the respondent sees, for example
+  which parts. What's possible differs per questionnaire.
+* "Automatic actions after completion": what RoQua does after the respondent has filled
+  in the questionnaire, as your administrator set it up for this measurement. See
+  [Manual measurements](/en/docs/epd/measure/measurements/#the-table).
+
+Click "Use these settings" when you're done with a questionnaire. Questionnaires without
+settings get a green tick straight away.
+
+### Respondent
+
+Here you see who you're preparing the questionnaires for, and which email address RoQua
+knows for that respondent. If the email address is wrong or missing, change it with
+"Edit". Without an email address you can't send an invitation by email.
+
+If the dossier doesn't have a respondent of this type yet, for example no parent, you
+create one here with "Create respondent".
+
+### Moment
+
+"Fillable from" sets when the respondent can start filling in the questionnaires. It's
+set to now by default, but can be up to a year ahead. That way you can, for example,
+prepare the questionnaires for the evaluation in three months already at intake.
+
+Prepared questionnaires don't stay open forever. They expire after the period your
+organization has set (the date is shown at "Prepared questionnaires expire on"), or
+otherwise after a year. After that the respondent can no longer fill them in.
+
+### Invite
+
+Here you decide how the respondent learns that something is ready:
+
+* **"Send via email when ready to fill out"**: RoQua sends an email when the
+  questionnaires become fillable. If you prepare them for three months from now, the
+  email only goes out in three months.
+* **"Invite via letter"**: after preparing, you go to the invitation letter's page.
+  There you can print it, download it as PDF or Word, or still send it by email.
+* **"Do not invite"**: RoQua sends nothing. Choose this if you give the respondent the
+  login code yourself, or if you want to create the invitation later through
+  [Invitation letters](/en/docs/epd/measure/notifications).
+
+With an invitation you also choose the text under "Select an invitation template:". It
+only lists invitations for this respondent type, and for your own team or for all teams.
+This protocol's invitations come first, then the general ones. Below the form you see
+what the invitation will look like.
+
+If you choose email, you can also have a reminder sent at "Send reminder after:", up to
+three months after the questionnaires become fillable. The reminder only goes out if
+the respondent hasn't filled in everything by then.
+
+## After preparing
+
+The questionnaires appear straight away on the dossier
+[overview](/en/docs/epd/overview/), under "Upcoming questionnaires", together with the
+respondent's login code. If you no longer want a questionnaire filled in, or want to
+change the order, do that in
+[Managing prepared questionnaires](/en/docs/epd/overview/pending-responses).
 
 :::tip
-<ul class="hints hints-sidebar">
-  <li>When preparing, you can also indicate from when the questionnaires should be ready. The selected lists can then only be completed from the chosen date.</li>
-  <li>If no email is known in our system for the respondent, you will not see the option to send an invitation.</li>
-  <li>The reminder is only sent if the list has not yet been completed.</li>
-  <li>The invitation that is selected by default is a setting of the protocol and can be adjusted by the RoQua coordinator of your organization.</li>
-</ul>
+Want to know when the respondent is done? In "Menu" → "My details and settings", tick
+"Receive an e-mail after a questionnaire you prepared is filled out".
 :::
+
+## Good to know
+
+* **A questionnaire that was already prepared is added again.** RoQua warns you with
+  "The following questionnaires were already prepared". Otherwise the respondent has to
+  fill in the questionnaire twice, so remove the duplicate in
+  [Managing prepared questionnaires](/en/docs/epd/overview/pending-responses).
+* **Which invitation is selected in advance depends on the protocol.** If the protocol
+  has its own invitation and RoQua knows the respondent's email address, "Send via email
+  when ready to fill out" is already selected. Otherwise "Do not invite" is.
+* **Can't you invite at all?** Then there is no invitation that fits this protocol,
+  this respondent type and your team. First check that the right
+  [team](/en/docs/epd/measure/#the-team-matters-beyond-this-page) is selected. If it is,
+  your ROM coordinator can create an invitation in
+  [Invitation templates](/en/docs/admin/rom_config/invitation_templates).
