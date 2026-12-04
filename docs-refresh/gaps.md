@@ -11,13 +11,13 @@ Paths in the Docs column are relative to `src/content/docs/docs/`.
 | "Overzicht" (timeline: "Aankomende vragenlijsten", "Actieve automatische protocollen", "Recente activiteiten") | Menu > Overzicht, or the logo | covered: `epd/overview/index.mdx` | | |
 | "Klaargezette vragenlijsten beheren" | Overzicht > "Aankomende vragenlijsten" > "Aanpassen" | covered: `epd/overview/pending-responses.mdx` | | |
 | "Invulbaar op eigen initiatief" | Overzicht section + "Eigen initiatief toestaan" in the fill-out wizard | covered: `features/self-initiables.mdx` | | The page's "Nog uit te zoeken" list can now be answered: the switch is the "Eigen initiatief" checkbox on the meting form in Admin (`show_self_initiable_ui`). |
-| "Nieuwe meting" (search/filter protocols, measurements, questionnaires) | Button in the header (also Ctrl/Cmd+M); Menu > "Vragenlijsten" opens it filtered on measurements | covered: `epd/measure/index.mdx` | | Text still says "Automatische protocollen: TODO". |
+| "Nieuwe meting" (search/filter protocols, measurements, questionnaires) | Button in the header (also Ctrl/Cmd+M); Menu > "Vragenlijsten" opens it filtered on measurements | covered: `epd/measure/index.mdx` | | |
 | "Klaarzetten…" | Nieuwe meting > meting > Klaarzetten | covered: `epd/measure/measurements/klaarzetten.mdx` | | |
-| "Direct invullen" (interview / overnemen van papier) | Nieuwe meting > meting > Direct invullen | covered: `epd/measure/measurements/direct-invullen.mdx` | | Paper date can no longer be in the future (2026-08-21). |
-| "Non-respons" (create, and view/edit an existing one from the timeline) | Fill-out wizard; timeline item | partly: `epd/measure/measurements/non-respons.mdx` | low | Only creation is described. |
-| "Auto-Protocollen" page (active, "Afgelopen en gestopte automatische protocollen", "Nieuw automatisch protocol starten", detail page) | Menu > Data verzamelen > Auto-Protocollen | partly: `epd/measure/automatic_protocols.mdx` | high | Only start/stop from Nieuwe meting is described. Missing: the menu page, the detail page (respondent, template, "Personalisaties"), the new detail page with timeline (2026-10-08), "Meetmomenten" for fixed schedules (2026-11-23). |
+| "Direct invullen" (interview / overnemen van papier) | Nieuwe meting > meting > Direct invullen | covered: `epd/measure/measurements/direct-invullen.mdx` | | |
+| "Non-respons" (create, and view/edit an existing one from the timeline) | Fill-out wizard; timeline item | covered: `epd/measure/measurements/non-respons.mdx` | | |
+| "Auto-Protocollen" page (active, "Afgelopen en gestopte automatische protocollen", "Nieuw automatisch protocol starten", detail page) | Menu > Data verzamelen > Auto-Protocollen | covered: `epd/measure/automatic_protocols.mdx` | | The "Afgelopen en gestopte automatische protocollen" page is not covered: nothing in the app links to it. |
 | "Uitnodigingsbrieven" (create) | Menu > Data verzamelen > Uitnodigingsbrieven | covered: `epd/measure/notifications.mdx` | | |
-| Notification detail ("Notificatie details": delivery status, sent attempts, bounce reason) | Click a notification in the timeline | partly: `epd/measure/notifications.mdx` (step 4) | medium | Delivery status and attempts are new (2026-08-18). Clinicians will see "niet bezorgd" and need to know what to do. |
+| Notification detail ("Notificatie details": delivery status, sent attempts, bounce reason) | Click a notification in the timeline | covered: `epd/measure/notifications.mdx` | | |
 | "Sociale netwerken" | Menu > Data verzamelen (only when RoQua has set up an interview for the organization) | none | medium | New 2026-11-18. Used with the Petra research project. |
 | "Uitkomsten" (tabs "Overzicht", "Schalen", "Grafieken", "Antwoorden", "Uitleg") | Menu > Analyse > Uitkomsten | partly: `epd/outcome.mdx` | medium | "Overzicht" and "Uitleg" tabs are not described. Radar chart can show older fill-outs (2026-10-06). |
 | "Rapporten" (old flow, report detail, "Opnieuw genereren", print, PDF) | Menu > Analyse > Rapporten | partly: `epd/reports.mdx` | medium | Says the button is "bovenaan de timeline" and download is Word. Both outdated (see below). |
@@ -119,12 +119,10 @@ Paths in the Docs column are relative to `src/content/docs/docs/`.
 ## Release notes not reflected in the docs
 
 - `2024-03-11-kenmerken-export-en-protocollen-menu.md`: custom "kenmerk" on protocols, measurements and notification templates → `admin/rom_config/protocols.mdx`
-- `2024-10-31-nieuwe-layout-en-protocolbescherming.md`: new layout for klaarzetten/invullen → screenshots in `epd/measure/measurements/*`
 - `2025-02-06-verbergen-metingen-petra-app.md`: questionnaires are hidden, not deleted, when removed from a meting → `admin/rom_config/protocols.mdx`
 - `2025-02-25-taal-wisselen-protocollen-filteren.md`: language switch in the EPD menu; protocol filter in Admin → new short section in an EPD page; `admin/rom_config/protocols.mdx`
 - `2025-03-24-nieuwe-timeline-en-vragenlijstengine.md`: SQLite export gets its own menu item; "Aangevraagde Exportbestanden" page → `admin/data_exports.mdx` or new page
 - `2025-04-03-opties-zelf-invulbare-vragenlijsten.md`: self-initiable reminders, personalisation, end time → `features/self-initiables.mdx`
-- `2025-04-29-zoekfunctie-non-response-dossiergegevens.md`: viewing/editing non-response moved to the new app → `epd/measure/measurements/non-respons.mdx`
 - `2025-05-07-patient-eerst-openstaande-vragenlijsten.md`: patient shown first among pending questionnaires → `epd/overview/index.mdx`
 - `2025-06-04-infoblok-en-bulkacties.md`: regular admin users can run bulk actions → new page for bulk actions
 - `2025-07-30-nieuwe-metingen-indeling-verbeteringen.md`: e-mail to clinician when a questionnaire is completed; notification template per auto protocol; "always all free questionnaires" on a meting → `epd/first_use.mdx` (preferences), `admin/rom_config/protocols.mdx`
@@ -133,8 +131,6 @@ Paths in the Docs column are relative to `src/content/docs/docs/`.
 - `2026-03-09-roqua-admin-redesign-eerste-paginas.md`: Admin redesign → all admin screenshots
 - `2026-05-06-notificatietemplates-en-rechten.md`: template editor with SMS preview and history; assign only rights you hold → `admin/rom_config/invitation_templates.mdx`, `admin/users.mdx`
 - `2026-07-12-voornaamwoorden-instelbaar-patienten.md`: pronouns per patient → `epd/client-data.mdx`
-- `2026-08-18-niet-bezorgde-notificatie-zichtbaar.md` and `2026-08-18-verzendpogingen-notificaties.md`: delivery status on notifications → `epd/measure/notifications.mdx`
-- `2026-08-21-direct_response_in_past.md`: no future date for paper entry → `epd/measure/measurements/direct-invullen.mdx`
 - `2026-08-25-nieuwe-indeling-admin-navigatie.md`: new admin sidebar groups (Dossiers, ROM-config, Data, Integratie, Gebruikers, Organisatie) → docs sidebar structure under `admin/` (the "Overig" group no longer exists)
 - `2026-08-26-dossierbronnen-admin.md`: "Dossierbronnen" → new page under `admin/integration/`
 - `2026-08-28-oru-koppeling-pagina.md`: ORU settings moved to "ORU-koppeling" → move section out of `admin/settings.mdx` into a new integration page
@@ -151,7 +147,6 @@ Paths in the Docs column are relative to `src/content/docs/docs/`.
 - `2026-10-06-radargrafiek-alle-invullingen.md`: radar chart shows older fill-outs → `epd/outcome.mdx`
 - `2026-10-06-uitkomsten-per-pagina.md`: client portal outcomes paged → respondent-side page (new)
 - `2026-10-08-contactgegevens.md` (major): "Contactgegevens" → new page
-- `2026-10-08-nieuwe-pagina-automatisch-protocol.md`: new auto protocol detail page with timeline → `epd/measure/automatic_protocols.mdx`
 - `2026-10-08-protocol-inactief-maken-foutmelding.md`: message when deactivating a protocol in use → `admin/rom_config/protocols.mdx`
 - `2026-10-15-afwijkende-geboortedatum-instellen.md`: deviating birth date → `epd/client-data.mdx`
 - `2026-10-15-petra-stemmingsvragen-kiezen.md`, `2026-10-28-petra-eindtijd-aanpasbaar.md`, `2026-12-01-petra-rapport-nieuwe-pagina.md`: PETRA diary composition and reports → new page
@@ -161,7 +156,6 @@ Paths in the Docs column are relative to `src/content/docs/docs/`.
 - `2026-11-15-dossierimport-robuuster.md`: Excel CSV import → `admin/dossiers.mdx`
 - `2026-11-16-actieve-abonnementen-automatische-protocollen.md`: active subscription count → new admin auto-protocol page
 - `2026-11-18-sociale-netwerken.md`: "Sociale netwerken" → new page
-- `2026-11-23-meetmomenten-vast-schema.md`: "Meetmomenten" for fixed-schedule auto protocols → `epd/measure/automatic_protocols.mdx`
 - `2026-11-24-vragenlijsten-altijd-einddatum.md`: every questionnaire has an end date → `epd/measure/measurements/klaarzetten.mdx`, `admin/settings.mdx` ("Vervalperiode")
 - `2026-11-25-statistieken-vernieuwd.md`: new "Statistieken" page → new page; fix `admin/overview.mdx`
 - `2026-11-25-telefoonnummer-account.md`: phone number on admin account → `admin/index.mdx`

@@ -19,12 +19,20 @@ Issues that cut across pages. Decisions are marked **Decision**, with a recommen
 - Names are flat and numbered (`dossier_quests4a.png`), so you can't tell from a name
   which page uses an image.
 
-**Decision D1: how do we make screenshots from now on?**
-Recommendation: generate them all from specs in `roqua`, and write them straight into
-this repo's `public/screenshots/<module>/<page>-<what>.png` (via an env var pointing at
-the docs checkout). Make a hand-made image only when seeding the scenario is unreasonable,
-and note it in `screenshots.md`. This costs some work in `roqua` up front, but the next UI
-change becomes a re-run instead of another audit.
+**Decision D1 (decided): scripts in this repo, run against the roqua dev server.**
+Each docs page with screenshots gets a setup script, which puts the dev database in the
+right state with `bin/rails runner` starting from the demo org seed, and a Playwright
+script that captures cropped images. See `scripts/screenshots/README.md`. The old specs
+in `roqua` are not used. The Klaarzetten page is the first one done this way, and is
+the example for the others.
+
+Guidelines that came out of it:
+
+- Crop to the part of the screen the text is about. Leave out the top bar and
+  menus: they change most often, and they made most of the old images outdated.
+- Use fictional people only (`ScreenshotSetup.reset_dossier` makes "Sanne Voorbeeld").
+- Highlight sparingly, at most one element per image.
+- Name images `<module>/<page>-<what>.png`.
 
 ## T2. The navigation in the docs no longer matches the app
 
@@ -132,3 +140,27 @@ decided whether they are bugs.
 - The prefiller unit hint contradicts the code (`admin/rom_config/prefillers`).
 - Two ways to fill in lab values exist side by side: the FHIR prefiller and the new lab
   fields. Which one is current? (`features/lab-results F3`)
+
+Found while rewriting the "Vragenlijsten afnemen" pages:
+
+- Searching "Nieuwe meting" for a protocol name shows everything in that protocol, and
+  ignores the "Type meting" and "Respondenten" filters (`features/Measure/Choose/functions.ts`).
+- Direct invullen: pick "Overnemen van papier", change the date, switch back to
+  "Interview", and the hidden date is still sent (`CreateDirect/index.tsx`, not tried in
+  the app). Leaving a direct session without saving leaves an open invulling for a
+  year that nobody can see or open.
+- Non-respons: deleting one leaves its lists active in the export with an empty
+  `_non_response` column. The form accepts a "Datum meting" in the future.
+- Automatisch protocol: "Stoppen..." on the new page stops with reason `unspecified`, so
+  the timeline shows no reason; the old page records "door een medewerker". Its
+  confirmation doesn't say that open lists are removed too. `activities.json` has no
+  text for `UNSUBSCRIBED_BY_RESPONDENT`. "Voor wie wil je dit auto protocol starten?"
+  shows an empty list when no respondent fits.
+- Uitnodigingsbrieven: "Filter op protocol:" shows the team filter's text. A manual
+  "Verstuur e-mail" is recorded as event "uitnodiging", not "handmatig verzonden".
+- Untranslated or odd text: "Search", "No results.", "Select all", "Loading..." in the
+  questionnaire table; "Preview", "From:", "To:", "Subject:" and the aria label
+  "preview.documentAriaLabel" in the invitation preview; "Emailadres:" hard-coded;
+  "organizatie", "vaneen", "1 auto-protocollen en 1 handmatige metingen"; "taal ." in
+  the non-response reasons; the birth date in the dossier header in English ("Wed Mar
+  14 1990"); "u" in several `FillOutWizard.json` strings.

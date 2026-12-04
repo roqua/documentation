@@ -1,16 +1,85 @@
 ---
-title: Direct Invullen
+title: Direct invullen
 sidebar:
   order: 2030102
 ---
 
 import Screenshot from "@components/Screenshot.astro";
 
+Met "Direct invullen" voer je zelf de antwoorden van een respondent in. Dat is handig
+in twee situaties: je neemt de vragenlijst nu samen met de respondent af, of de
+respondent heeft hem al op papier ingevuld en jij neemt de antwoorden over. Er wordt
+niets klaargezet en niets verstuurd, dus de respondent heeft geen inlogcode nodig.
+
+Direct invullen is niet altijd de juiste keuze:
+
+* Wil de respondent de lijst zelf invullen, bijvoorbeeld thuis? Gebruik dan
+  [Klaarzetten](/docs/epd/measure/measurements/klaarzetten).
+* Is de lijst bedoeld voor jou als medewerker? Op het tabblad "Medewerker" staat geen
+  "Direct invullen"; daar vul je de lijst in met "Invullen…". Zie
+  [Handmatige metingen](/docs/epd/measure/measurements/).
+* Wordt de lijst niet ingevuld? Registreer dan een
+  [non-respons](/docs/epd/measure/measurements/non-respons).
+
+## Het formulier
+
+Kies via "Nieuwe meting" de meting, vink op het tabblad van de respondent de
+vragenlijsten aan en klik op "Direct invullen".
+
 <Screenshot src="/screenshots/epd/measure-direct-invullen.png" />
 
-Soms is het wenselijk om een vragenlijst direct namens een respondent in te kunnen vullen. Dit kan door een vragenlijst te selecteren en op de knop Direct invullen te klikken. Er verschijnt nu een scherm waarin u de gewenste situatie kunt kiezen.
+Bovenaan staan de lijsten die je hebt gekozen. Is er voor een lijst iets in te stellen
+of na te kijken, zoals "Personalisaties", dan staat die opengeklapt. Dat werkt net als
+bij [Klaarzetten](/docs/epd/measure/measurements/klaarzetten#vragenlijsten): klik op
+"Gebruik deze instellingen" als je klaar bent met een lijst.
 
-1. **Interview** - Je neemt nu een vragenlijst af samen met de patiënt.
-2. **Overnemen van papier** - Je voert een vragenlijst in die eerder al op papier is ingevuld. Wanneer je deze optie kiest verschijnt nog de mogelijkheid om in te stellen op welke datum de papieren lijst is afgenomen.
+Onder "Huidige situatie" kies je hoe je de antwoorden invoert. Die keuze bepaalt hoe de
+vragenlijst eruitziet, hoe streng RoQua controleert, en welke datum de invulling
+krijgt.
 
-Klik op "Invullen" om te beginnen met het invullen van de vragenlijst. Dit gaat zonder klaarzetten en zonder inlogcodes.
+### Interview
+
+Kies "Interview" als je de vragenlijst nu samen met de respondent doorloopt. Je ziet
+de lijst pagina voor pagina, en je kunt pas naar de volgende pagina als de verplichte
+vragen beantwoord zijn. De invulling krijgt de datum en tijd waarop je klaar bent.
+
+### Overnemen van papier
+
+Kies "Overnemen van papier" als de respondent de lijst al op papier heeft ingevuld.
+Alle vragen staan dan op één pagina, zodat je de antwoorden snel kunt overtypen.
+
+Bij "Afnamedatum" vul je in wanneer de respondent de papieren lijst heeft ingevuld. Dat
+mag vandaag zijn of eerder, maar niet in de toekomst. Neem je een lijst van vorige
+maand pas nu over, dan komt hij toch op de juiste plek in de grafieken.
+
+Op papier blijft weleens een vraag open. Daarom kun je een overgenomen lijst ook
+opslaan als niet alles beantwoord is. Klik je op "Klaar" terwijl er nog vragen open
+staan, dan markeert RoQua die rood en verschijnt "Toch opslaan":
+
+<Screenshot src="/screenshots/epd/measure-direct-invullen-toch-opslaan.png" />
+
+Ontbrekende antwoorden mogen dan, maar een ongeldig antwoord, zoals een getal buiten
+het toegestane bereik, moet je wel verbeteren. Houd er rekening mee dat RoQua voor een
+onvolledige lijst soms geen schaalscores kan berekenen.
+
+## Wat er wordt opgeslagen
+
+De antwoorden horen bij de respondent, niet bij jou: ze staan in het dossier als een
+invulling van bijvoorbeeld de cliënt, en tellen zo mee in de
+[uitkomsten](/docs/epd/outcome). RoQua legt wel vast dat jij ze hebt ingevoerd.
+
+In de [data-export](/docs/admin/data_exports) zie je dat terug: `<vragenlijst>_date`
+is de datum van de invulling (bij papier de afnamedatum), en `<vragenlijst>_compl_by`
+is jouw EPD-id.
+
+## Na het invullen
+
+Heb je meer lijsten gekozen, dan vul je ze na elkaar in. Na de laatste kom je terug op
+het [overzicht](/docs/epd/overview/) van het dossier. Daar staat elke lijst onder
+"Recente activiteiten" als "Ingevuld".
+
+:::caution
+Verlaat je een lijst voordat je hem hebt opgeslagen, dan staat hij daarna nergens
+klaar: niet voor jou en niet voor de respondent. Begin in dat geval opnieuw met
+"Direct invullen".
+:::

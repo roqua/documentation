@@ -12,8 +12,10 @@ nothing will tell us when they stop matching.
 ## Referenced images
 
 Aggregated from the Screenshots tables in `pages/`. The page file has the evidence for each verdict.
+"done" means the image is made by a script in `scripts/screenshots/`. The Generator column
+otherwise names an old spec in `roqua`, which we no longer use (see `themes.md` D1).
 
-| Image | Page | Verdict | Generator spec |
+| Image | Page | Verdict | Generator |
 | --- | --- | --- | --- |
 | `/screenshots/dataexport.png` | [admin/data_exports.md](pages/admin/data_exports.md) | outdated | `spec/features/screenshots/admin_spec.rb` |
 | `gegevens-wijzigen.png` (relative) | [admin/dossiers.md](pages/admin/dossiers.md) | outdated | none |
@@ -55,11 +57,9 @@ Aggregated from the Screenshots tables in `pages/`. The page file has the eviden
 | `/screenshots/client_portal_manage_login_3.png` | [epd/client-portal-login.md](pages/epd/client-portal-login.md) | outdated | none |
 | `/screenshots/eerste_gebruik_1.png` | [epd/first_use.md](pages/epd/first_use.md) | outdated | none |
 | `/screenshots/eerste_gebruik_2.png` | [epd/first_use.md](pages/epd/first_use.md) | outdated | none |
-| `/screenshots/dossier_autoprot2.png` | [epd/measure/automatic_protocols.md](pages/epd/measure/automatic_protocols.md) | outdated | `spec/features/screenshots/epd_spec.rb:356-357` |
-| `/screenshots/epd/measure-measurement.png` | [epd/measure/measurements/index.md](pages/epd/measure/measurements/index.md) | outdated | none |
-| `/screenshots/epd/measure-professional-controls.png` | [epd/measure/measurements/index.md](pages/epd/measure/measurements/index.md) | outdated | none |
-| `/screenshots/epd/measure-respondent-controls.png` | [epd/measure/measurements/index.md](pages/epd/measure/measurements/index.md) | outdated | none |
-| `/screenshots/epd/measure-nonresponse.png` | [epd/measure/measurements/non-respons.md](pages/epd/measure/measurements/non-respons.md) | outdated | none |
+| `/screenshots/epd/measure-measurement.png` | `epd/measure/measurements/index.mdx` | done | `scripts/screenshots/epd/measure/measurements/index` |
+| `/screenshots/epd/measure-nonresponse.png` | `epd/measure/measurements/non-respons.mdx` | done | `scripts/screenshots/epd/measure/measurements/non-respons` |
+| `/screenshots/epd/measure-non-respons-tijdlijn.png` | `epd/measure/measurements/non-respons.mdx` | done | `scripts/screenshots/epd/measure/measurements/non-respons` |
 | `/screenshots/outcome2.png` | [epd/outcome.md](pages/epd/outcome.md) | outdated | `spec/features/screenshots/epd_spec.rb` (scenario 'outcome', `outcome2`) |
 | `/screenshots/outcome3.png` | [epd/outcome.md](pages/epd/outcome.md) | outdated | `spec/features/screenshots/epd_spec.rb` (`outcome3`) |
 | `/screenshots/outcome4.png` | [epd/outcome.md](pages/epd/outcome.md) | outdated | `spec/features/screenshots/epd_spec.rb` (`outcome4`) |
@@ -79,17 +79,21 @@ Aggregated from the Screenshots tables in `pages/`. The page file has the eviden
 | `/screenshots/client_portal_manage_dossier.png` | [epd/client-portal-login.md](pages/epd/client-portal-login.md) | ok | none |
 | `/screenshots/client_portal_manage_login_1.png` | [epd/client-portal-login.md](pages/epd/client-portal-login.md) | ok | none |
 | `/screenshots/client_portal_navbar.png` | [epd/client-portal-login.md](pages/epd/client-portal-login.md) | ok | none |
-| `/screenshots/epd/measure-autoprotocol.png` | [epd/measure/automatic_protocols.md](pages/epd/measure/automatic_protocols.md) | ok | none |
-| `/icons/star-icon.png` | [epd/measure/index.md](pages/epd/measure/index.md) | ok | none |
-| `/screenshots/epd/measure-filters.png` | [epd/measure/index.md](pages/epd/measure/index.md) | ok | none |
-| `/screenshots/epd/measure-page.png` | [epd/measure/index.md](pages/epd/measure/index.md) | ok | none |
-| `/screenshots/epd/measure-direct-invullen.png` | [epd/measure/measurements/direct-invullen.md](pages/epd/measure/measurements/direct-invullen.md) | ok | none |
-| `/screenshots/epd/measure-professional.png` | [epd/measure/measurements/index.md](pages/epd/measure/measurements/index.md) | ok | none |
-| `/screenshots/epd/measure-klaarzetten.png` | [epd/measure/measurements/klaarzetten.md](pages/epd/measure/measurements/klaarzetten.md) | ok | none |
-| `/screenshots/epd/notifications-create1.png` | [epd/measure/notifications.md](pages/epd/measure/notifications.md) | ok | none |
-| `/screenshots/epd/notifications-create2.png` | [epd/measure/notifications.md](pages/epd/measure/notifications.md) | ok | none |
-| `/screenshots/epd/notifications-create3.png` | [epd/measure/notifications.md](pages/epd/measure/notifications.md) | ok | none |
-| `/screenshots/epd/notifications-show.png` | [epd/measure/notifications.md](pages/epd/measure/notifications.md) | ok | none |
+| `/screenshots/epd/measure-autoprotocol.png` | `epd/measure/automatic_protocols.mdx` | done | `scripts/screenshots/epd/measure/automatic_protocols` |
+| `/screenshots/epd/measure-automatic-protocols-starten.png` | `epd/measure/automatic_protocols.mdx` | done | `scripts/screenshots/epd/measure/automatic_protocols` |
+| `/screenshots/epd/measure-automatic-protocols-overzicht.png` | `epd/measure/automatic_protocols.mdx` | done | `scripts/screenshots/epd/measure/automatic_protocols` |
+| `/screenshots/epd/measure-automatic-protocols-lopend.png` | `epd/measure/automatic_protocols.mdx` | done | `scripts/screenshots/epd/measure/automatic_protocols` |
+| `/screenshots/epd/measure-page.png` | `epd/measure/index.mdx` | done | `scripts/screenshots/epd/measure/index` |
+| `/screenshots/epd/measure-zoeken.png` | `epd/measure/index.mdx` | done | `scripts/screenshots/epd/measure/index` |
+| `/screenshots/epd/measure-direct-invullen.png` | `epd/measure/measurements/direct-invullen.mdx` | done | `scripts/screenshots/epd/measure/measurements/direct-invullen` |
+| `/screenshots/epd/measure-direct-invullen-toch-opslaan.png` | `epd/measure/measurements/direct-invullen.mdx` | done | `scripts/screenshots/epd/measure/measurements/direct-invullen` |
+| `/screenshots/epd/measure-professional.png` | `epd/measure/measurements/index.mdx` | done | `scripts/screenshots/epd/measure/measurements/index` |
+| `/screenshots/epd/measure-klaarzetten-kiezen.png` | `epd/measure/measurements/klaarzetten.mdx` | done | `scripts/screenshots/epd/measure/measurements/klaarzetten` |
+| `/screenshots/epd/measure-klaarzetten.png` | `epd/measure/measurements/klaarzetten.mdx` | done | `scripts/screenshots/epd/measure/measurements/klaarzetten` |
+| `/screenshots/epd/notifications-create1.png` | `epd/measure/notifications.mdx` | done | `scripts/screenshots/epd/measure/notifications` |
+| `/screenshots/epd/notifications-create2.png` | `epd/measure/notifications.mdx` | done | `scripts/screenshots/epd/measure/notifications` |
+| `/screenshots/epd/notifications-create3.png` | `epd/measure/notifications.mdx` | done | `scripts/screenshots/epd/measure/notifications` |
+| `/screenshots/epd/notifications-show.png` | `epd/measure/notifications.mdx` | done | `scripts/screenshots/epd/measure/notifications` |
 | `/screenshots/epd/overview_autoprotocol_section.png` | [epd/overview/index.md](pages/epd/overview/index.md) | ok | none |
 | `/screenshots/epd/overview_pending_section.png` | [epd/overview/index.md](pages/epd/overview/index.md) | ok | none |
 | `/screenshots/epd/overview_selfinit_section.png` | [epd/overview/index.md](pages/epd/overview/index.md) | ok | none |

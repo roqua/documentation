@@ -6,50 +6,95 @@ sidebar:
 
 import Screenshot from "@components/Screenshot.astro";
 
-Bovenaan elk scherm in RoQua staat de knop "Nieuwe Meting".
+Elke meting begint met de knop "Nieuwe meting" rechtsboven in het scherm. Je komt dan
+op "Start nieuwe meting", met de protocollen van je organisatie.
 
 <Screenshot src="/screenshots/epd/measure-page.png" />
 
-Onderin staat de lijst van alle protocollen die binnen jouw organisatie geconfigureerd zijn. Binnen een protocol kunnen twee dingen zitten:
+## Wat je kunt starten
 
-* Handmatige metingen: dit is waar je eenmalig met de hand vragenlijsten kiest en klaarzet. Tijdens het klaarzetten kun je kiezen voor een uitnodiging om te versturen, en eventueel een herinnering.
-* Automatische protocollen: TODO
+Een protocol bundelt de vragenlijsten die je organisatie voor een bepaald doel heeft
+ingericht, bijvoorbeeld voor een behandeling. Klap een protocol open om te zien wat erin
+zit. Dat kunnen twee soorten metingen zijn:
 
-:::tip
-## Favorieten
-<img src="/icons/star-icon.png" style={{float: "right", border: "1px solid black"}} />
-Waarschijnlijk werk je het meest met een kleine set aan protocollen. Bij die protocollen kun je dan op het Ster-knopje klikken om ze te markeren als favoriet. Protocollen die jij een ster geeft verschijnen voor je bovenin de lijst, en staan ook meteen opengeklapt.
-:::
+* **Handmatige metingen** (het klembordicoon). Jij kiest welke vragenlijsten nu nodig
+  zijn. Je zet ze één keer klaar, of je vult ze meteen in. Rechts zie je hoeveel
+  vragenlijsten de meting heeft en voor wie ze zijn: één type respondent, zoals
+  "Patiënt", of het aantal types. Zie [Handmatige metingen](/docs/epd/measure/measurements/).
+* **Automatische protocollen** (het kalendericoon). Je start het protocol één keer.
+  Daarna zet RoQua de vragenlijsten volgens een vast schema steeds opnieuw klaar en
+  verstuurt de uitnodigingen, tot het protocol is afgelopen of iemand het stopt. Zie
+  [Automatische protocollen](/docs/epd/measure/automatic_protocols).
 
-## Zoeken en filteren
+Wil je op één moment meten, zoals bij de intake of een tussentijdse evaluatie, kies dan
+een handmatige meting. Moeten dezelfde lijsten op vaste momenten terugkomen, zoals elke
+drie maanden of elke dag in een dagboekperiode, dan is een automatisch protocol handiger.
+Je hoeft dan niet zelf aan elke ronde te denken.
 
-<Screenshot src="/screenshots/epd/measure-filters.png" />
+Onderaan de lijst staan de **expertmodules** van je organisatie, zoals PETRA. Een
+expertmodule is een aparte toepassing die met RoQua samenwerkt. Klap de module open en
+klik op de knop eronder, bijvoorbeeld "PETRA dagboek openen...". Je vindt de modules ook
+in het "Menu", onder "Modules".
 
-Om snel het juiste protocol te vinden kun je de lijst filteren op verschillende manieren:
+## Het juiste protocol vinden
 
-### Afdeling
+Met de filters bovenaan maak je de lijst korter:
 
-Met dit filter kun je de protocollen beperken tot een specifieke afdeling. Deze instelling slaat op naar je gebruikersprofiel en wordt ook op andere pagina's binnen RoQua gebruikt.
+* **"Toon afdeling"** toont alleen de protocollen voor die afdeling, plus de protocollen
+  die voor alle afdelingen gelden. Dit filter zie je alleen als je organisatie
+  afdelingen gebruikt.
+* **"Type meting"** toont alleen "Auto-protocollen", alleen "Handmatige metingen" of
+  alleen "Expertmodules".
+* **"Respondenten"** toont alleen de metingen en automatische protocollen voor één type
+  respondent, bijvoorbeeld "1e Ouder" of "Leraar".
 
-### Type meting
+Weet je hoe een vragenlijst heet, maar niet in welk protocol hij zit? Typ dan een deel
+van de naam in het zoekveld en klik op "Zoek". RoQua zoekt in de namen van protocollen,
+metingen, automatische protocollen, expertmodules en vragenlijsten. De gevonden
+protocollen klappen open. Zit de vragenlijst in een meting, dan staat hij achter
+"Bevat:", zodat je ziet waarom die meting in de resultaten staat.
 
-Hier kun je filteren op het soort meting:
-- **Alle**: toont alle beschikbare protocollen
-- **Autoprotocollen**: alleen protocollen die automatisch vragenlijsten klaarzetten
-- **Handmatige metingen**: protocollen waarbij je handmatig vragenlijsten kiest en klaarzet
-- **Expertmodules**: speciale modules zoals bijvoorbeeld PETRA
+Op de naam van een vragenlijst vind je alleen handmatige metingen. Een automatisch
+protocol met die vragenlijst vind je alleen op de naam van het automatische protocol
+zelf.
 
-### Respondenten
+<Screenshot src="/screenshots/epd/measure-zoeken.png" />
 
-Filter op het type respondent waarvoor de vragenlijsten bedoeld zijn, bijvoorbeeld patiënt, ouder, partner of leerkracht.
+### Favorieten
 
-### Vrije tekst zoeken
+Werk je vooral met een paar protocollen, geef ze dan een ster. Bij "Sorteer op:
+Favorieten eerst" staan ze bovenaan, en ze staan meteen open als je de pagina opent.
+Favorieten zijn persoonlijk. Je collega's hebben hun eigen favorieten.
 
-Je kunt ook zoeken op tekst. Het systeem doorzoekt dan de volgende velden:
-- Protocolnaam
-- Metingnaam
-- Vragenlijstnaam
+"Favorieten eerst" is de standaard. Je kunt ook sorteren op "Alfabetisch A-Z" of
+"Alfabetisch Z-A", of op "Standaard", de volgorde waarin de protocollen zijn aangemaakt.
+De volgende keer dat je de pagina opent, staat de sortering weer op "Favorieten eerst".
 
-Als je zoekt op tekst gebeuren er twee dingen:
-- Alle protocollen klappen automatisch open, zodat je meteen kunt zien wat erin zit
-- Als een vragenlijstnaam matcht met je zoekopdracht, dan tonen we een lijstje van de vragenlijsten die gevonden zijn. Zo weet je precies waarom een bepaald protocol in de resultaten verschijnt.
+### De afdeling werkt verder dan deze pagina
+
+De afdeling die je kiest, wordt in je profiel opgeslagen. Je ziet hem dus de volgende
+keer weer, en RoQua gebruikt hem ook elders:
+
+* Vragenlijsten die je klaarzet of invult krijgen je afdeling mee. In de data-export
+  staat bij elke vragenlijst bij welke afdeling hij hoort.
+* Bij [Klaarzetten](/docs/epd/measure/measurements/klaarzetten) zie je alleen
+  uitnodigingen voor je afdeling, plus de uitnodigingen die voor alle afdelingen
+  gelden.
+* Bij [Uitnodigingsbrieven](/docs/epd/measure/notifications) en bij het maken van een
+  rapport staat de lijst met templates al op je afdeling gefilterd.
+
+Let er dus op dat de juiste afdeling gekozen is voordat je iets klaarzet of invult.
+Sommige organisaties laten pas protocollen zien als je een afdeling hebt gekozen. Je
+ziet dan "Kies eerst een afdeling".
+
+## Kun je een protocol niet vinden?
+
+* **Kijk naar de filters.** Kom je via "Menu" → "Vragenlijsten" op deze pagina, dan
+  staat "Type meting" al op "Handmatige metingen" en zie je geen automatische
+  protocollen. Zet het filter op "Alle soorten".
+* **Kijk naar de afdeling.** Een protocol dat alleen voor een andere afdeling is
+  bedoeld, zie je niet. Kies "Toon alle" om alles te zien, als je organisatie dat
+  toestaat.
+* **Nog steeds niet?** Dan is het protocol misschien uitgezet, of niet voor deze
+  situatie ingericht. Vraag het je ROM-coördinator. Die beheert de protocollen in de
+  [Beheermodule](/docs/admin/rom_config/protocols).
