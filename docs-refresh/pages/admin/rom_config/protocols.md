@@ -60,6 +60,11 @@ The "Tijdspanne" section and EPD screenshot explain EPD behaviour. That belongs 
 Type: screenshot
 `epd_recently_answered_fixed_questionnaires.png` shows AUDIT (completed 23 September 2014) ticked in the main list, while the text says recent lists appear separately and are never preselected. It is also the old EPD UI; the generator now targets the new fill-out wizard which has a separate "recent nog ingevuld" list (`frontend/apps/epd/src/locales/nl/FillOutWizard.json:29-35`). Regenerate.
 
+### F13. "Acties na invullen": the config side, and cross-links with the EPD
+Type: gap
+The page doesn't mention "Acties na invullen" at all. An action is set on a questionnaire within one measurement (`MeasuredQuestionnaire has_many :response_callbacks`), not on the questionnaire itself: when a condition holds (a certain answer chosen), RoQua adds a measurement to the fill-out session or starts an automatic protocol (`app/models/response_callbacks/`). Explain what ROM coordinators can set up here and why they'd use it.
+The EPD side is already written: the info panel and the Medewerker "Invullen…" section on `epd/measure/measurements/index.mdx` (anchor `#de-tabel`), and "kan ook vanzelf starten" on `epd/measure/automatic_protocols.mdx`. Once this section exists, link it from those places, and link back from here to the EPD pages.
+
 ### F12. Language
 Type: language
 "alwaar" is archaic. Mixes "u" (line 32) with impersonal style. Uses "lijsten" and "vragenlijsten" interchangeably. "Verwijderde protocollen" should become "inactieve protocollen" throughout to match the UI.
