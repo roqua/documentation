@@ -1,41 +1,139 @@
 ---
-title: Manual preparation
+title: Manual measurements
 sidebar:
-  label: Manual measurements
   order: 2030100
 ---
 
 import Screenshot from "@components/Screenshot.astro";
 
+A measurement is a set of questionnaires within a protocol, for example for intake or an
+evaluation. Your administrator puts it together. When you open a measurement through
+[New measurement](/en/docs/epd/measure/), you choose which questionnaires you need now
+and what to do with them: have the respondent fill them in, fill them in yourself, or
+record why they won't be filled in.
+
 <Screenshot src="/screenshots/epd/measure-measurement.png" />
 
-Within a measurement there are questionnaires suitable for different types of respondents. In the screenshot above you can see, for example, that there are questionnaires for the therapist or other employee of your organization, and questionnaires for the client's caregiver.
+## Tabs
 
-Below that is a table with the questionnaires.
+A measurement can hold questionnaires for different respondents. Each respondent type
+has its own tab, in the order "Professional", "Patient", "1st Parent", "2nd Parent",
+"Teacher" and "Caregiver". You only see the tabs the measurement has questionnaires for.
+If there are questionnaires for the client, RoQua opens the "Patient" tab.
 
-### Staff questionnaires
+The buttons below the table apply to the questionnaires you've ticked on the current
+tab. If you also want to prepare questionnaires for, say, a parent, you do that
+separately, from that parent's tab.
 
-<Screenshot src="/screenshots/epd/measure-professional-controls.png" />
+## The table
 
-At the very end are the options to continue. For staff members there is only the option to "Fill out". Within RoQua, staff questionnaires are answered and completed directly.
+Each row is a questionnaire, with its name and a short description. The search field
+above the table searches names and descriptions. That saves time in measurements with
+many questionnaires.
+
+The "i" button at the end of a row opens a panel with more about the questionnaire:
+
+* "License": whether there are license costs for administering the questionnaire.
+* "Berekende scores" (this heading isn't translated yet): a description of the scores
+  RoQua calculates from the answers, if the questionnaire has any.
+* "Automatic actions after completion": what RoQua does after the questionnaire is
+  filled in, for example offer a next measurement or start an
+  [automatic protocol](/en/docs/epd/measure/automatic_protocols) when a certain answer
+  is given. Such an action isn't part of the questionnaire itself: your administrator
+  set it up for the questionnaire in this measurement. So the same questionnaire can
+  have different actions in another measurement, or none. This heading only appears if
+  such an action is set up.
+
+### Most recent answer
+
+This column shows when this questionnaire was last filled in by this respondent type in
+this dossier. It doesn't matter which measurement or protocol that was for. It helps you
+decide whether it makes sense to administer the questionnaire again now.
+
+* **A date.** The last time the questionnaire was filled in.
+* **"Recently".** The questionnaire was filled in within the
+  [time span](/en/docs/admin/rom_config/protocols#time-span) your administrator set for
+  this questionnaire. A new administration is probably not needed. If a questionnaire has
+  no time span, you always see the date. See also
+  [Recently completed questionnaires](/en/docs/features/recently-completed).
+* **"-".** This respondent has never filled in the questionnaire in this dossier.
+* **"Not available".** The answers to this questionnaire are stored as those of a
+  different respondent than the tab shows, for example a client version that a staff
+  member fills in. RoQua then shows no date.
+
+### Ticked in advance
+
+Your administrator can set per measurement which questionnaires are already
+[ticked](/en/docs/admin/rom_config/protocols#selected-by-default) when you open the
+measurement. A questionnaire showing "Recently" is never ticked in advance, even if the
+administrator set it up that way. In the example above that applies to MANSA. You can
+always change the ticks yourself.
+
+## What do you want to do?
+
+The buttons are below the table. They only work once you've ticked at least one
+questionnaire.
+
+### "Prepare…"
+
+The respondent fills in the questionnaires themselves, at a time that suits them,
+through an invitation or with their login code. You can also prepare the questionnaires
+for a later moment. Use this when the respondent isn't with you. See
+[Prepare](/en/docs/epd/measure/measurements/klaarzetten).
+
+### "Fill in now"
+
+You enter the answers on the respondent's behalf now: in an interview together with the
+client, or by copying a questionnaire that was filled in on paper. No login code or
+invitation is needed. See
+[Fill in now](/en/docs/epd/measure/measurements/direct-invullen).
+
+### "Non-Response"
+
+There's no measurement now, and you record why, for example because the client couldn't
+be approached. The reason ends up in the data export. See
+[Non-response](/en/docs/epd/measure/measurements/non-respons).
+
+### "Allow own initiative"
+
+You don't prepare anything, but give the respondent the right to start these
+questionnaires themselves from now on, as often as needed, with the login code they
+already have. The button only appears if your administrator has enabled this for the
+measurement. See [Questionnaires on own initiative](/en/docs/features/self-initiables).
+
+### Staff questionnaires: "Fill in…"
+
+The "Professional" tab holds questionnaires a staff member fills in, such as the HoNOS.
+It only has the "Fill in…" button: you fill in the questionnaires yourself straight
+away. How that works is described [below](#filling-in-staff-questionnaires).
+
+Your organization can set staff questionnaires to work like those of other respondents.
+This tab then also has "Prepare…" and "Non-Response", and "Allow own initiative" if the
+measurement allows it. "Fill in now" is never there: here you use "Fill in…" instead.
+
+## Filling in staff questionnaires
 
 <Screenshot src="/screenshots/epd/measure-professional.png" />
 
-Before you start filling out the questionnaires, you can optionally indicate that the answers you are going to give are not from now, but from an earlier date, and that you are now entering them retroactively.
+Under "Questionnaires" are the questionnaires you chose. If there is something to set or
+check for a questionnaire, it's expanded. You may find:
 
-### Client and other respondents
+* "Personalizations": settings that determine what you see in the questionnaire. What's
+  possible differs per questionnaire.
+* "Automatic actions after completion": what RoQua does after you've filled in the
+  questionnaire, as your administrator set it up for this measurement (see
+  [The table](#the-table)).
+* "Prefill": answers RoQua takes from your organization's EPD, with the date the value
+  was determined. Check them before you start.
+* "Import lab results from source system": lab values you can have copied into the
+  questionnaire. See [Lab results](/en/docs/features/lab-results).
 
-<Screenshot src="/screenshots/epd/measure-respondent-controls.png" />
+Click "Use these settings" when you're done with a questionnaire. Questionnaires without
+settings get a green tick straight away, as in the example.
 
-For all other types of respondents, the most common route is that you prepare the questionnaires for administration, and the respondent then receives a link with which they can be completed. For this you choose the "Prepare..." button.
+"Fill out date:" is set to today. If you're entering answers about an earlier moment,
+choose that date. The answers get that date, and that's where they appear in the
+outcomes and the data export. A date in the future isn't allowed.
 
-In addition, it is also possible that you have a client in front of you, and together you go through a questionnaire in an interview. This is under the "Fill out directly" button.
-
-It can also be that a questionnaire has been completed on paper, and that this now needs to be entered into RoQua so that the results are calculated and all history is kept together. This is also under the "Fill out directly" button.
-
-Finally, it may be that your organization also wants to track when clients do not want to complete questionnaires. That falls under the "Non-response" button.
-
-## Additional information
-
-* In the "recent answer" column it is indicated when that questionnaire was last completed. This can be useful to assess whether it is necessary to have this list completed again, or whether the previous measurement can still be considered applicable.
-* Your administrator can set which questionnaires are pre-checked for a measurement. A questionnaire with a recent completion is never pre-checked.
+Click "Fill in" to start. When you're done, you return to the dossier
+[overview](/en/docs/epd/overview/).

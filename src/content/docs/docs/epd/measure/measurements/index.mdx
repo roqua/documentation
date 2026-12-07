@@ -1,47 +1,136 @@
 ---
-title: Handmatig klaarzetten
+title: Handmatige metingen
 sidebar:
-  label: Handmatige metingen
   order: 2030100
 ---
 
 import Screenshot from "@components/Screenshot.astro";
 
+Een meting is een set vragenlijsten binnen een protocol, bijvoorbeeld voor de intake of
+een evaluatie. Je beheerder stelt die samen. Als je via
+[Nieuwe meting](/docs/epd/measure/) een meting opent, kies je welke lijsten je nu nodig
+hebt en wat je ermee doet: de respondent ze laten invullen, ze zelf invullen, of
+vastleggen waarom ze niet worden ingevuld.
+
 <Screenshot src="/screenshots/epd/measure-measurement.png" />
 
-Binnen een meting zitten vragenlijsten die voor verschillende types respondenten geschikt zijn. In de screenshot hierboven zie je bijvoorbeeld dat er vragenlijsten zijn voor de behandelaar of andere medewerker van je organisatie, en vragenlijsten zijn voor de mantelzorger van de cliënt.
+## Tabbladen
 
-Daaronder staat een tabel met de vragenlijsten.
+Een meting kan lijsten bevatten voor verschillende respondenten. Elk type respondent
+heeft een eigen tabblad, in de volgorde "Medewerker", "Patiënt", "1e Ouder", "2e Ouder",
+"Leraar" en "Mantelzorger". Je ziet alleen de tabbladen waarvoor de meting lijsten heeft.
+Zijn er lijsten voor de cliënt, dan opent RoQua het tabblad "Patiënt".
 
-### Medewerkervragenlijsten
+De knoppen onder de tabel gelden voor de lijsten die je op het huidige tabblad hebt
+aangevinkt. Wil je ook lijsten voor bijvoorbeeld een ouder klaarzetten, dan doe je dat
+apart, vanaf het tabblad van die ouder.
 
-<Screenshot src="/screenshots/epd/measure-professional-controls.png" />
+## De tabel
 
-Helemaal aan het einde staan de opties om verder te gaan. Voor medewerkers is er alleen de keuze voor "Invullen". Binnen RoQua worden medewerkerlijsten direct in beantwoord en ingevuld.
+Elke rij is een vragenlijst, met de naam en een korte omschrijving. Met het zoekveld
+boven de tabel zoek je op naam en omschrijving. Dat scheelt zoeken in metingen met veel
+lijsten.
+
+De knop met de "i" aan het eind van een rij opent een paneel met meer over de lijst:
+
+* "Licentie": of er licentiekosten verbonden zijn aan het afnemen van de lijst.
+* "Berekende scores": een beschrijving van de scores die RoQua uit de antwoorden
+  berekent, als de vragenlijst die heeft.
+* "Automatische acties na invullen": wat RoQua doet nadat de lijst is ingevuld,
+  bijvoorbeeld bij een bepaald antwoord een volgende meting aanbieden of een
+  [automatisch protocol](/docs/epd/measure/automatic_protocols) starten. Zo'n actie
+  hoort niet bij de vragenlijst zelf: je beheerder heeft hem ingesteld voor de lijst in
+  deze meting. Dezelfde vragenlijst kan in een andere meting dus andere acties hebben,
+  of geen. Dit kopje staat er alleen als zo'n actie is ingesteld.
+
+### Laatst ingevuld
+
+Deze kolom laat zien wanneer deze vragenlijst in dit dossier voor het laatst is ingevuld
+door dit type respondent. Het maakt niet uit bij welke meting of welk protocol dat was.
+Zo zie je of het zin heeft de lijst nu opnieuw af te nemen.
+
+* **Een datum.** De laatste keer dat de lijst is ingevuld.
+* **"Recentelijk".** De lijst is ingevuld binnen de
+  [tijdspanne](/docs/admin/rom_config/protocols#tijdspanne) die je beheerder voor deze
+  vragenlijst heeft ingesteld. Een nieuwe afname is dan waarschijnlijk niet nodig. Heeft
+  een lijst geen tijdspanne, dan zie je altijd de datum. Zie ook
+  [Recent ingevulde vragenlijsten](/docs/features/recently-completed).
+* **"-".** Deze respondent heeft de lijst in dit dossier nog nooit ingevuld.
+* **"Niet beschikbaar".** De antwoorden op deze lijst worden opgeslagen als die van een
+  andere respondent dan het tabblad aangeeft, bijvoorbeeld een cliëntversie die een
+  medewerker invult. RoQua toont dan geen datum.
+
+### Vooraf aangevinkt
+
+Je beheerder kan per meting instellen welke lijsten al
+[aangevinkt](/docs/admin/rom_config/protocols#standaard-aangevinkt) staan als je de
+meting opent. Een lijst met "Recentelijk" staat nooit vooraf aangevinkt, ook niet als de
+beheerder dat zo heeft ingesteld. In het voorbeeld hierboven geldt dat voor MANSA. Je
+kunt de vinkjes altijd zelf aanpassen.
+
+## Wat wil je doen?
+
+Onder de tabel staan de knoppen. Ze werken pas als je minstens één lijst hebt aangevinkt.
+
+### "Klaarzetten…"
+
+De respondent vult de lijsten zelf in, op een moment dat het hen uitkomt, via een
+uitnodiging of met de inlogcode. Je kunt de lijsten ook voor een later moment
+klaarzetten. Gebruik dit als de respondent niet bij je zit. Zie
+[Klaarzetten](/docs/epd/measure/measurements/klaarzetten).
+
+### "Direct invullen"
+
+Jij voert de antwoorden nu in namens de respondent: in een interview samen met de
+cliënt, of door een op papier ingevulde lijst over te nemen. Er is geen inlogcode of
+uitnodiging nodig. Zie [Direct invullen](/docs/epd/measure/measurements/direct-invullen).
+
+### "Non-Respons"
+
+Er wordt nu niet gemeten, en je legt vast waarom, bijvoorbeeld omdat de cliënt niet
+benaderd kon worden. De reden komt in de data-export. Zie
+[Non-respons](/docs/epd/measure/measurements/non-respons).
+
+### "Eigen initiatief toestaan"
+
+Je zet niets klaar, maar geeft de respondent het recht om deze lijsten voortaan zelf te
+starten, zo vaak als nodig, met de inlogcode die de respondent al heeft. De knop staat
+er alleen als je beheerder dit voor de meting heeft aangezet. Zie
+[Vragenlijsten op eigen initiatief](/docs/features/self-initiables).
+
+### Medewerkerlijsten: "Invullen…"
+
+Op het tabblad "Medewerker" staan lijsten die een medewerker zelf invult, zoals de
+HoNOS. Daar staat alleen de knop "Invullen…": je vult de lijsten meteen zelf in. Hoe dat
+werkt, staat [hieronder](#medewerkerlijsten-invullen).
+
+Je organisatie kan instellen dat medewerkerlijsten werken zoals die van andere
+respondenten. Dan staan op dit tabblad ook "Klaarzetten…" en "Non-Respons", en
+"Eigen initiatief toestaan" als de meting dat toestaat. "Direct invullen" staat er nooit:
+dat doe je hier met "Invullen…".
+
+## Medewerkerlijsten invullen
 
 <Screenshot src="/screenshots/epd/measure-professional.png" />
 
-Voordat je aan het invullen van de vragenlijsten begint kun je eventueel nog aangeven dat de antwoorden die je gaat geven niet van nu zijn, maar van een eerdere datum, en dat je ze nu retroactief aan het invoeren bent.
+Onder "Vragenlijsten" staan de lijsten die je hebt gekozen. Is er voor een lijst iets
+in te stellen of na te kijken, dan staat die opengeklapt. Je kunt daar tegenkomen:
 
-### Cliënt en andere respondenten
+* "Personalisaties": instellingen die bepalen wat je in de lijst te zien krijgt. Wat er
+  kan, verschilt per vragenlijst.
+* "Automatische acties na invullen": wat RoQua doet nadat je de lijst hebt ingevuld,
+  zoals je beheerder dat voor deze meting heeft ingesteld (zie [De tabel](#de-tabel)).
+* "Vooraf invullen": antwoorden die RoQua uit het EPD van je organisatie haalt, met de
+  datum waarop de waarde is bepaald. Kijk ze na voordat je begint.
+* "Labbepalingen overnemen uit bronsysteem": labwaarden die je in de lijst kunt laten
+  overnemen. Zie [Labbepalingen automatisch invullen](/docs/features/lab-results).
 
-<Screenshot src="/screenshots/epd/measure-respondent-controls.png" />
+Klik op "Gebruik deze instellingen" als je klaar bent met een lijst. Lijsten zonder
+instellingen hebben meteen een groen vinkje, zoals in het voorbeeld.
 
-Voor alle andere typen respondenten is de meest gebruikelijke route dat je de vragenlijsten klaar voor afname, en krijgt de respondent daarna een link waarmee ze ingevuld kunnen worden. Hiervoor kies je de knop "Klaarzetten..."
+Bij "Afnamedatum:" staat vandaag. Voer je antwoorden in over een eerder moment, kies dan
+die datum. De invulling krijgt die datum, en daarop staat hij in de uitkomsten en in de
+data-export. Een datum in de toekomst kan niet.
 
-Daarnaast is het ook mogelijk dat je een cliënt tegenover je hebt, en samen in een interview door een vragenlijst heen gaat. Dit zit onder de knop "Direct Invullen".
-
-Ook kan het zijn dat een vragenlijst op papier is ingevuld, en dat deze nu ingevoerd moet worden in RoQua zodat de uitkomsten berekend worden en alle geschiedenis bij elkaar blijft. Ook dit zit onder de knop "Direct Invullen".
-
-Tenslotte kan het zijn dat jouw organisatie ook wil bijhouden wanneer cliënten vragenlijsten niet willen invullen. Dat valt onder de knop "Non-respons".
-
-Bij sommige metingen staat er nog een knop "Eigen initiatief toestaan". Daarmee geef je de respondent het recht om de geselecteerde vragenlijsten voortaan zelf op te starten.
-
-:::note[Zie ook]
-[Vragenlijsten op eigen initiatief](/docs/features/self-initiables) — wanneer deze knop verschijnt, wat de respondent ervan merkt en hoe je het recht weer intrekt.
-:::
-
-## Overige informatie
-
-* In de kolom "recent antwoord" staat aangegeven wanneer die vragenlijst voor het laatst ingevuld is. Dit kan handig zijn om te beoordelen of het nodig is deze lijst opnieuw te laten invullen, of dat de vorige meting nog wel van toepassing geacht kan worden.
-* Je beheerder kan bij een meting instellen welke vragenlijsten vooraf al aangevinkt zijn. Een vragenlijst met een recente invulling wordt nooit vooraf aangevinkt.
+Klik op "Invullen" om te beginnen. Als je klaar bent, kom je terug op het
+[overzicht](/docs/epd/overview/) van het dossier.

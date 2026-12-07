@@ -6,26 +6,136 @@ sidebar:
 
 import Screenshot from "@components/Screenshot.astro";
 
-Normally you can create and send invitation letters at the same time as preparing questionnaires. However, it may be that this has not been done, and therefore RoQua also has a separate page to do this afterwards. This is under Menu -> Invitation letters.
+Usually you arrange the invitation while
+[preparing](/en/docs/epd/measure/measurements/klaarzetten) the questionnaires. Through
+"Menu" → "Invitation letters" you create an invitation separately. That's useful when:
 
-## 1. Recipient
+* you chose "Do not invite" while preparing, and the respondent now needs an invitation
+  after all;
+* a letter got lost, or the respondent can no longer find the email;
+* the email address was wrong and you've corrected it;
+* you want to remind the respondent that questionnaires are still waiting.
 
-The first step is that you have to choose who you want to send the letter to. In this overview you can also see how many questionnaires are ready. You can also choose someone for whom no lists are ready. You can then download or print the letter as a PDF. However, it is never possible to send a letter by email when there is nothing to fill out at that time.
+Despite the name, it isn't only about letters. You can send the same invitation by
+email, print it or download it.
+
+## An invitation belongs to a respondent
+
+An invitation doesn't contain a fixed set of questionnaires. It holds a personal link
+and login code. With those, the respondent can fill in everything that's ready at that
+moment. That has two consequences:
+
+* A second invitation doesn't prepare anything extra. For the respondent it's a
+  reminder.
+* If other questionnaires need to be filled in,
+  [prepare](/en/docs/epd/measure/measurements/klaarzetten) them first. The respondent
+  finds them with the same link or code.
+
+## Creating an invitation
+
+### 1. Recipient
 
 <Screenshot src="/screenshots/epd/notifications-create1.png" />
 
-## 2. Template
+Choose who the invitation is for. For each respondent you see how many questionnaires
+they can fill in now. If nothing is open now, that's shown in orange. Questionnaires that
+only become fillable later aren't counted here. You can still choose such a respondent.
+If nothing is ready at all, not even for later, you can only print or download the
+invitation, not send it by email.
 
-The next step is to choose the right template for the invitation. The list of templates is grouped by protocol. Some templates are marked as "general", and these are in the very first group. A template can be linked to multiple protocols at the same time, and then you will see it in multiple groups.
+### 2. Template
 
 <Screenshot src="/screenshots/epd/notifications-create2.png" />
 
-## 3. Preview
+Choose the invitation's text. You only see templates meant for the respondent type you
+chose, such as the client or a parent.
+
+The templates are grouped. At the top are the "General templates", which you can use
+with any protocol. Below that, each protocol lists its templates. So a template can be
+in more than one group.
+
+"Filter by team:" and "Filter by protocol:" shorten the list. The team filter starts on
+your own team, and choosing another one is also saved as your team. Templates that
+aren't linked to a team are always shown.
+
+### 3. Preview & send
 
 <Screenshot src="/screenshots/epd/notifications-create3.png" />
 
-## 4. Created
+You see the invitation as the respondent will get it, and the respondent's email
+address. If the address is wrong, change it with "Edit".
 
-A page is opened containing the content of the invitation letter and buttons for sending, downloading, printing and deleting the invitation. Note that questionnaires that are ready for a respondent are not deleted when an invitation for this respondent is deleted. For deleting prepared questionnaires, see the section "Preparing or filling out questionnaires".
+Under "Attention" there can be two warnings:
+
+* **"No questionnaires are pending for this respondent."** See step 1.
+* **RoQua doesn't know the client's first or last name.** The invitation then uses three
+  dots, and starts with something like "Dear ...". Fill in the name if you can. If the
+  name comes from the EPD, do that there.
+
+Click "Create". That doesn't send anything yet. RoQua saves the invitation and opens its
+page, where you choose what to do with it.
+
+## The invitation's page
+
+On this page you send the invitation, and later see whether that worked. You also get
+here from the dossier overview: it lists "Invitation created", with a "View" button. If
+you chose "Invite via letter" while preparing, you also land on this page afterwards.
+
+### Sending, printing or downloading
+
+* **"Send email"** sends the invitation to the respondent's email address. You confirm
+  with "Send". You can send the same invitation again later, for example as a reminder.
+* **"PDF"** and **"Word"** download the invitation. You can still edit the Word version
+  before sending or printing it.
+* **"Print"** opens a version to print.
+
+The page keeps track of when the invitation was last downloaded and printed.
+
+The "Send email" button doesn't work if no email address is known, or if nothing is
+ready for the respondent any more. "Cannot be sent" then explains why.
+
+### Did the email arrive?
 
 <Screenshot src="/screenshots/epd/notifications-show.png" />
+
+The page lists every time the invitation was sent.
+
+"delivered" only means no message came back saying the email couldn't be delivered. It
+doesn't mean the email is in the respondent's inbox. If a spam filter puts it in the
+junk folder, or throws it away, RoQua doesn't hear about it. If the respondent says
+nothing arrived while it says "delivered", ask them to check their spam folder. A message
+that the email couldn't be delivered can also arrive later.
+
+If the last attempt failed, you see "Last attempt not delivered", with the reason where
+possible, such as "mailbox does not exist" or "mailbox full". Hover over a line for more
+details.
+
+What you do then depends on the reason:
+
+* **The address doesn't exist.** Ask the respondent for the right address and change it
+  with "Change email address". If that link isn't there, the address comes from the EPD
+  and you change it there. Then send the invitation again.
+* **The mailbox is full.** Try again later, or pass on the login code another way, for
+  example with a printed letter.
+
+If an earlier email to this respondent didn't arrive, there's a warning about it under
+"Attention", on the page of every invitation for this respondent. The warning disappears
+once you change the email address, or once another email has been sent to the
+respondent.
+
+If no email reaches a respondent at all any more, for example because they unsubscribed
+or marked the emails as spam, that's shown below the email address. "Send email" still
+works then, but the email won't arrive. Pass on the login code another way, for example
+with a printed letter, or ask the respondent for a different email address.
+
+## Good to know
+
+* **Deleting an invitation leaves the questionnaires in place.** "Delete" only removes
+  the invitation. If you also don't want the questionnaires filled in any more, remove
+  them in [Managing prepared questionnaires](/en/docs/epd/overview/pending-responses).
+* **Invitations by text message** look different on this page: you see the text and
+  when it was sent. They come from [automatic
+  protocols](/en/docs/epd/measure/automatic_protocols); here you only create invitations
+  for email and paper.
+* **Missing a template?** Your ROM coordinator creates templates in
+  [Invitation templates](/en/docs/admin/rom_config/invitation_templates).

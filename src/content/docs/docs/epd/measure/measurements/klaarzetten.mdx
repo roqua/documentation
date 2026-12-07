@@ -6,15 +6,116 @@ sidebar:
 
 import Screenshot from "@components/Screenshot.astro";
 
+Met klaarzetten laat je een respondent vragenlijsten invullen op een moment dat het de
+respondent uitkomt, meestal thuis. Je kiest de lijsten, RoQua zet ze klaar, en de
+respondent vult ze in via de link in een uitnodiging of met de inlogcode.
+
+Klaarzetten is niet altijd de juiste keuze:
+
+* Zit de cliënt tegenover je, of is de lijst al op papier ingevuld? Gebruik dan
+  [Direct invullen](/docs/epd/measure/measurements/direct-invullen).
+* Wordt de lijst niet ingevuld, bijvoorbeeld omdat de cliënt niet benaderd kon
+  worden? Registreer dan een [non-respons](/docs/epd/measure/measurements/non-respons).
+* Moeten dezelfde lijsten op vaste momenten terugkomen? Dan is een
+  [automatisch protocol](/docs/epd/measure/automatic_protocols) handiger.
+
+## Vragenlijsten kiezen
+
+Kies via "Nieuwe meting" de meting, vink de vragenlijsten aan die je wilt klaarzetten
+en klik op "Klaarzetten…".
+
+<Screenshot src="/screenshots/epd/measure-klaarzetten-kiezen.png" />
+
+De kolom "Laatst ingevuld" helpt je beslissen of een lijst nu nodig is. Staat er
+"Recentelijk", dan is de lijst zo kort geleden ingevuld dat het waarschijnlijk geen
+zin heeft hem opnieuw af te nemen. Zo'n lijst wordt daarom niet vooraf aangevinkt. Zie
+[Recent ingevulde vragenlijsten](/docs/features/recently-completed).
+
+## Het formulier
+
 <Screenshot src="/screenshots/epd/measure-klaarzetten.png" />
 
-Op het tweede scherm kun je extra opties opgeven, zoals het versturen van een uitnodiging/herinnering en het klaarzetten voor de toekomst.
+### Vragenlijsten
+
+Bovenaan staan de lijsten die je hebt gekozen. Is er voor een lijst iets in te stellen
+of na te kijken, dan staat die opengeklapt. Je kunt daar tegenkomen:
+
+* "Personalisaties": instellingen die bepalen wat de respondent te zien krijgt,
+  bijvoorbeeld welke onderdelen. Wat er kan, verschilt per vragenlijst.
+* "Automatische acties na invullen": wat RoQua doet nadat de respondent de lijst heeft
+  ingevuld, zoals je beheerder dat voor deze meting heeft ingesteld. Zie
+  [Handmatige metingen](/docs/epd/measure/measurements/#de-tabel).
+
+Klik op "Gebruik deze instellingen" als je klaar bent met een lijst. Lijsten zonder
+instellingen hebben meteen een groen vinkje.
+
+### Respondent
+
+Hier zie je voor wie je de lijsten klaarzet, en welk e-mailadres RoQua van die
+respondent kent. Klopt het e-mailadres niet, of ontbreekt het, pas het dan aan met
+"Bewerken". Zonder e-mailadres kun je geen uitnodiging per e-mail sturen.
+
+Heeft het dossier nog geen respondent van dit type, bijvoorbeeld nog geen ouder, dan
+maak je die hier aan met "Respondent aanmaken".
+
+### Moment
+
+Bij "Invulbaar vanaf" kies je vanaf wanneer de respondent de lijsten kan invullen. Dat
+staat standaard op nu, maar kan tot een jaar vooruit. Zo kun je bijvoorbeeld bij de
+intake alvast de lijsten voor de evaluatie over drie maanden klaarzetten.
+
+Klaargezette lijsten blijven niet eindeloos openstaan. Ze verlopen na de termijn die
+je organisatie heeft ingesteld (die zie je bij "Klaargezette lijsten verlopen na"),
+of anders na een jaar. Daarna kan de respondent ze niet meer invullen.
+
+### Uitnodigen
+
+Hier bepaal je hoe de respondent te horen krijgt dat er iets klaarstaat:
+
+* **"Via email versturen zodra invulbaar"**: RoQua stuurt een e-mail op het moment dat
+  de lijsten invulbaar worden. Zet je ze klaar voor over drie maanden, dan gaat de
+  e-mail pas over drie maanden de deur uit.
+* **"Via brief uitnodigen"**: na het klaarzetten kom je op de pagina van de
+  uitnodigingsbrief. Daar kun je hem afdrukken, als PDF of Word downloaden, of toch nog
+  per e-mail versturen.
+* **"Niet uitnodigen"**: RoQua stuurt niets. Kies dit als je de respondent zelf de
+  inlogcode geeft, of als je de uitnodiging later wilt maken via
+  [Uitnodigingsbrieven](/docs/epd/measure/notifications).
+
+Bij een uitnodiging kies je ook de tekst onder "Selecteer een uitnodiging:". Daar staan
+alleen uitnodigingen voor dit type respondent, en voor je eigen afdeling of voor alle
+afdelingen. Eerst komen die van dit protocol, daarna de algemene. Onder het formulier
+zie je hoe de uitnodiging eruit komt te zien.
+
+Kies je voor een e-mail, dan kun je bij "Stuur reminder na:" ook een herinnering laten
+sturen, maximaal drie maanden na het invulbaar worden. De herinnering gaat alleen uit
+als de respondent dan nog niet alles heeft ingevuld.
+
+## Na het klaarzetten
+
+De lijsten staan meteen op het [overzicht](/docs/epd/overview/) van het dossier,
+onder "Aankomende vragenlijsten", samen met de inlogcode van de respondent. Wil je een
+lijst toch niet meer laten invullen, of de volgorde aanpassen, dan doe je dat bij
+[Klaargezette vragenlijsten beheren](/docs/epd/overview/pending-responses).
 
 :::tip
-<ul class="hints hints-sidebar">
-  <li>Bij het klaarzetten kun je ook aangeven vanaf wanneer de vragenlijsten moeten klaarstaan. De geselecteerde lijsten zijn dan pas vanaf de gekozen datum in te vullen.</li>
-  <li>Als voor de respondent geen email in ons systeem bekend is, zul je de optie om een uitnodiging te sturen niet zien.</li>
-  <li>De herinnering wordt alleen verstuurd als de lijst nog niet is ingevuld.</li>
-  <li>De uitnodiging die standaard is geselecteerd is een instelling van het protocol en kan aangepast worden door de roquacoordinator van je instelling.</li>
-</ul>
+Wil je weten wanneer de respondent klaar is? Zet dan bij "Menu" → "Mijn gegevens en
+instellingen" het vinkje "Ontvang een e-mail wanneer een vragenlijst die ik heb
+klaargezet wordt ingevuld" aan.
 :::
+
+## Goed om te weten
+
+* **Een lijst die al klaarstond, komt er nog een keer bij.** RoQua waarschuwt dan met
+  "De volgende lijsten zijn dubbel klaargezet". De respondent moet de lijst anders
+  twee keer invullen, dus haal de dubbele weg bij
+  [Klaargezette vragenlijsten beheren](/docs/epd/overview/pending-responses).
+* **Welke uitnodiging vooraf is gekozen, hangt van het protocol af.** Heeft het
+  protocol een eigen uitnodiging en kent RoQua het e-mailadres van de respondent, dan
+  staat "Via email versturen zodra invulbaar" al aan. Anders staat "Niet uitnodigen"
+  aan.
+* **Kun je helemaal niet uitnodigen?** Dan is er geen uitnodiging die past bij dit
+  protocol, dit type respondent en je afdeling. Kijk eerst of de juiste
+  [afdeling](/docs/epd/measure/#de-afdeling-werkt-verder-dan-deze-pagina) gekozen is.
+  Klopt die, dan kan je ROM-coördinator een uitnodiging maken bij
+  [Uitnodigingstemplates](/docs/admin/rom_config/invitation_templates).

@@ -6,26 +6,141 @@ sidebar:
 
 import Screenshot from "@components/Screenshot.astro";
 
-Normaal gesproken kun je uitnodingsbrieven tegelijk met het klaarzetten van vragenlijsten maken en versturen. Het kan echter zijn dat dit niet gedaan is, en daarom heeft RoQua ook een losse pagina om dit achteraf alsnog te doen. Dit zit onder het Menu -> Uitnodigingsbrieven.
+Meestal regel je de uitnodiging meteen bij het [klaarzetten](/docs/epd/measure/measurements/klaarzetten).
+Via "Menu" → "Uitnodigingsbrieven" maak je een uitnodiging los van het klaarzetten.
+Dat is handig als:
 
-## 1. Ontvanger
+* je bij het klaarzetten "Niet uitnodigen" koos, en de respondent nu toch een
+  uitnodiging moet krijgen;
+* een brief kwijt is, of de respondent de e-mail niet meer kan vinden;
+* het e-mailadres niet klopte en je het hebt verbeterd;
+* je de respondent eraan wilt herinneren dat er nog lijsten klaarstaan.
 
-De eerste stap is dan dat je moet kiezen naar wie je de brief wil versturen. In dit overzicht kun je ook zien hoeveel vragenlijsten er klaar staan. Je kunt ook iemand kiezen voor wie geen lijsten klaar staan. Je kunt de brief dan wel als PDF downloaden of uitprinten. Het is echter nooit mogelijk om een brief te sturen per e-mail wanneer er op dat moment niks in te vullen is.
+Ondanks de naam gaat het niet alleen om brieven. Dezelfde uitnodiging kun je per e-mail
+versturen, afdrukken of downloaden.
+
+## Een uitnodiging hoort bij een respondent
+
+Een uitnodiging bevat geen vaste set vragenlijsten. Er staat een persoonlijke link en
+inlogcode in. Daarmee kan de respondent alles invullen wat op dat moment klaarstaat.
+Dat heeft twee gevolgen:
+
+* Een tweede uitnodiging zet niets extra klaar. Voor de respondent is het een
+  herinnering.
+* Moeten er andere lijsten ingevuld worden, zet die dan eerst
+  [klaar](/docs/epd/measure/measurements/klaarzetten). De respondent vindt ze met
+  dezelfde link of code.
+
+## Een uitnodiging maken
+
+### 1. Ontvanger
 
 <Screenshot src="/screenshots/epd/notifications-create1.png" />
 
-## 2. Template
+Kies voor wie de uitnodiging is. Per respondent zie je hoeveel vragenlijsten de
+respondent nu kan invullen. Staat er nu niets open, dan zie je dat in oranje. Lijsten
+die pas later invulbaar worden, tellen hier niet mee. Je kunt zo'n respondent wel
+kiezen. Staat er helemaal niets klaar, ook niet voor later, dan kun je de uitnodiging
+alleen afdrukken of downloaden, en niet per e-mail versturen.
 
-De volgende stap is het kiezen van de juiste template voor de uitnodiging. De lijst templates is gegroepeerd per protocol. Sommige templates zijn gemarkeerd als "algemeen", en deze staan in de allereerste groep. Een template kan aan meerdere protocollen tegelijk gekoppeld worden, en dan zie je die terug in meerdere groepen.
+### 2. Template
 
 <Screenshot src="/screenshots/epd/notifications-create2.png" />
 
-## 3. Voorbeeld
+Kies de tekst van de uitnodiging. Je ziet alleen templates die bedoeld zijn voor het
+type respondent dat je koos, zoals de cliënt of een ouder.
+
+De templates zijn gegroepeerd. Bovenaan staan de "Algemene templates", die je bij elk
+protocol kunt gebruiken. Daaronder staat per protocol welke templates erbij horen. Een
+template kan dus in meer dan één groep staan.
+
+Met "Filter op team:" en "Filter op protocol:" maak je de lijst korter. Met team wordt
+hier je afdeling bedoeld. Het teamfilter staat vooraf op je eigen afdeling, en een andere keuze wordt ook als jouw afdeling
+onthouden. Templates die niet aan een afdeling gekoppeld zijn, zie je altijd.
+
+### 3. Voorbeeld & versturen
 
 <Screenshot src="/screenshots/epd/notifications-create3.png" />
 
-## 4. Aangemaakt
+Je ziet de uitnodiging zoals de respondent hem krijgt, en het e-mailadres van de
+respondent. Klopt het adres niet, pas het dan aan met "Bewerken".
 
-Er wordt een pagina geopend met daarin de inhoud van de uitnodigingsbrief en knoppen voor het verzenden, downloaden, afdrukken en verwijderen van de uitnodiging. Merk op dat vragenlijsten die klaar staan voor een respondent niet verwijderd worden wanneer een uitnodiging voor deze respondent verwijderd wordt. Voor het verwijderen van klaargezette vragenlijsten, zie de sectie "Klaarzetten of invullen vragenlijsten".
+Onder "Let op" kunnen twee waarschuwingen staan:
+
+* **"Er staan geen vragenlijsten klaar voor deze respondent."** Zie stap 1.
+* **RoQua kent de voor- of achternaam van de cliënt niet.** De uitnodiging gebruikt
+  dan drie puntjes, en begint bijvoorbeeld met "Beste ...". Vul de naam aan als dat
+  kan. Komt de naam uit het EPD, dan doe je dat daar.
+
+Klik op "Aanmaken". Dat verstuurt nog niets. RoQua bewaart de uitnodiging en opent de
+pagina van de uitnodiging, waar je kiest wat je ermee doet.
+
+## De pagina van de uitnodiging
+
+Op deze pagina verstuur je de uitnodiging, en zie je later terug of dat gelukt is. Je
+komt er ook vanuit het overzicht van het dossier: daar staat "Uitnodiging gemaakt", met
+de knop "Bekijken". Kies je bij het klaarzetten "Via brief uitnodigen", dan kom je na
+het klaarzetten ook op deze pagina.
+
+### Versturen, afdrukken of downloaden
+
+* **"Verstuur e-mail"** stuurt de uitnodiging naar het e-mailadres van de respondent.
+  Je bevestigt dat nog met "Versturen". Je kunt dezelfde uitnodiging later opnieuw
+  versturen, bijvoorbeeld als herinnering.
+* **"PDF"** en **"Word"** downloaden de uitnodiging. De Word-versie kun je nog
+  aanpassen voordat je hem verstuurt of afdrukt.
+* **"Print"** opent een versie om af te drukken.
+
+De pagina houdt bij wanneer de uitnodiging voor het laatst is gedownload en geprint.
+
+De knop "Verstuur e-mail" werkt niet als er geen e-mailadres bekend is, of als er
+niets meer klaarstaat voor de respondent. Onder "Kan niet verstuurd worden" staat dan
+waarom.
+
+### Is de e-mail aangekomen?
 
 <Screenshot src="/screenshots/epd/notifications-show.png" />
+
+Op de pagina staat elke keer dat de uitnodiging is verstuurd.
+
+"afgeleverd" betekent alleen dat er geen melding is gekomen dat de e-mail niet bezorgd
+kon worden. Het betekent niet dat de e-mail in de inbox van de respondent staat. Zet
+een spamfilter hem in de map met ongewenste e-mail, of gooit het hem weg, dan krijgt
+RoQua daar geen bericht van. Zegt de respondent dat er niets is aangekomen terwijl er
+"afgeleverd" staat, vraag dan om in de spammap te kijken. Een melding dat de e-mail
+niet bezorgd kon worden, kan ook later nog binnenkomen.
+
+Ging de laatste poging mis, dan zie je "Laatste poging niet bezorgd", waar mogelijk met
+de reden, zoals "postbus bestaat niet" of "postbus vol". Beweeg je muis over een regel
+voor meer details.
+
+Wat je dan doet, hangt van de reden af:
+
+* **Het adres bestaat niet.** Vraag de respondent om het juiste adres en pas het aan
+  met "E-mailadres wijzigen". Staat die link er niet, dan komt het adres uit het EPD en
+  pas je het daar aan. Verstuur de uitnodiging daarna opnieuw.
+* **De postbus is vol.** Probeer het later nog eens, of geef de inlogcode op een andere
+  manier door, bijvoorbeeld met een afgedrukte brief.
+
+Is eerder een e-mail aan deze respondent niet aangekomen, dan staat daarover een
+waarschuwing onder "Let op", op de pagina van elke uitnodiging voor deze respondent.
+De waarschuwing verdwijnt zodra je het e-mailadres aanpast, of zodra er weer een
+e-mail naar de respondent is verstuurd.
+
+Komt er bij een respondent helemaal geen e-mail meer aan, bijvoorbeeld omdat die zich
+heeft afgemeld of de e-mails als spam heeft gemarkeerd, dan staat dat onder het
+e-mailadres. "Verstuur e-mail" werkt dan nog wel, maar de e-mail komt niet aan. Geef
+de inlogcode dan op een andere manier door, bijvoorbeeld met een afgedrukte brief, of
+vraag de respondent om een ander e-mailadres.
+
+## Goed om te weten
+
+* **Een uitnodiging verwijderen laat de lijsten staan.** Met "Verwijderen" verdwijnt
+  alleen de uitnodiging. Wil je ook de lijsten niet meer laten invullen, haal ze dan weg
+  bij [Klaargezette vragenlijsten beheren](/docs/epd/overview/pending-responses).
+* **Uitnodigingen per sms** zien er op deze pagina anders uit: je ziet de sms-tekst en
+  wanneer hij is verstuurd. Die komen van [automatische
+  protocollen](/docs/epd/measure/automatic_protocols); hier maak je alleen uitnodigingen
+  voor e-mail en papier.
+* **Mist er een template?** Templates maakt je ROM-coördinator bij
+  [Uitnodigingstemplates](/docs/admin/rom_config/invitation_templates).

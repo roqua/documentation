@@ -1,16 +1,80 @@
 ---
-title: Fill out directly
+title: Fill in now
 sidebar:
   order: 2030102
 ---
 
 import Screenshot from "@components/Screenshot.astro";
 
+With "Fill in now" you enter a respondent's answers yourself. That's useful in two
+situations: you're going through the questionnaire together with the respondent now, or
+the respondent already filled it in on paper and you're copying the answers. Nothing is
+prepared and nothing is sent, so the respondent doesn't need a login code.
+
+Filling in now isn't always the right choice:
+
+* Does the respondent want to fill in the questionnaire themselves, for example at
+  home? Use [Prepare](/en/docs/epd/measure/measurements/klaarzetten).
+* Is the questionnaire meant for you as a staff member? The "Professional" tab has no
+  "Fill in now"; there you fill in the questionnaire with "Fill in…". See
+  [Manual measurements](/en/docs/epd/measure/measurements/).
+* Won't the questionnaire be filled in? Record a
+  [non-response](/en/docs/epd/measure/measurements/non-respons).
+
+## The form
+
+Choose the measurement through "New measurement", tick the questionnaires on the
+respondent's tab and click "Fill in now".
+
 <Screenshot src="/screenshots/epd/measure-direct-invullen.png" />
 
-Sometimes it is desirable to be able to complete a questionnaire directly on behalf of a respondent. This can be done by selecting a questionnaire and clicking the Fill out directly button. A screen now appears in which you can choose the desired situation.
+At the top are the questionnaires you chose. If there is something to set or check for a
+questionnaire, such as "Personalizations", it's expanded. This works the same as in
+[Prepare](/en/docs/epd/measure/measurements/klaarzetten#questionnaires): click "Use
+these settings" when you're done with a questionnaire.
 
-1. **Interview** - You are now administering a questionnaire together with the patient.
-2. **Transfer from paper** - You are entering a questionnaire that has already been completed on paper. When you choose this option, the option to set the date on which the paper list was administered also appears.
+Under "Current situation" you choose how you enter the answers. That choice determines
+what the questionnaire looks like, how strictly RoQua checks the answers, and which date
+the answers get.
 
-Click "Fill out" to start filling out the questionnaire. This is done without preparing and without login codes.
+### Interview
+
+Choose "Interview" if you're going through the questionnaire together with the
+respondent now. You see the questionnaire page by page, and you can only go to the next
+page once the required questions are answered. The answers get the date and time you
+finish.
+
+### From paper
+
+Choose "From paper" if the respondent already filled in the questionnaire on paper. All
+questions are then on one page, so you can type the answers over quickly.
+
+At "Record date" you enter when the respondent filled in the paper questionnaire. That
+can be today or earlier, but not in the future. If you only now copy a questionnaire
+from last month, it still ends up in the right place in the graphs.
+
+On paper a question sometimes stays unanswered. That's why you can also save a copied
+questionnaire when not everything is answered. If you click "Done" while questions are
+still open, RoQua marks them red and "Save anyway" appears:
+
+<Screenshot src="/screenshots/epd/measure-direct-invullen-toch-opslaan.png" />
+
+Missing answers are then allowed, but you do have to correct an invalid answer, such as
+a number outside the allowed range. Keep in mind that RoQua sometimes can't calculate
+scale scores for an incomplete questionnaire.
+
+## What gets saved
+
+The answers belong to the respondent, not to you: they're in the dossier as answers from,
+for example, the client, and count towards the [outcomes](/en/docs/epd/outcome). RoQua
+does record that you entered them.
+
+You can see this in the [data export](/en/docs/admin/data_exports): `<questionnaire>_date`
+is the date of the answers (for paper, the record date), and
+`<questionnaire>_compl_by` is your EPD id.
+
+## After filling in
+
+If you chose several questionnaires, you fill them in one after the other. After the
+last one you return to the dossier [overview](/en/docs/epd/overview/). Each
+questionnaire is listed there under "Recent activities" as "Filled in".

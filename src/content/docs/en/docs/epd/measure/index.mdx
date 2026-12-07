@@ -1,55 +1,101 @@
 ---
-title: Preparing questionnaires
+title: Taking questionnaires
 sidebar:
   order: 2030000
 ---
 
 import Screenshot from "@components/Screenshot.astro";
 
-At the top of every screen in RoQua is the "New Measurement" button.
+Every measurement starts with the "New measurement" button at the top right of the
+screen. It opens "Start new measurement", with your organization's protocols.
 
 <Screenshot src="/screenshots/epd/measure-page.png" />
 
-At the bottom is the list of all protocols configured within your organization. Within a protocol there can be two things:
+## What you can start
 
-* Manual measurements: this is where you manually select and prepare questionnaires once. When preparing, you can choose an invitation to send, and optionally a reminder.
-* Automatic protocols: TODO
+A protocol bundles the questionnaires your organization has set up for a particular
+purpose, for example a treatment. Expand a protocol to see what's in it. It can hold two
+kinds of measurement:
 
-:::tip
-## Favorites
-<img src="/icons/star-icon.png" style={{float: "right", border: "1px solid black"}} />
-You probably work most with a small set of protocols. For those protocols you can then click the Star button to mark them as favorites. Protocols that you give a star will appear at the top of your list, and will also be immediately expanded.
-:::
+* **Manual measurements** (the clipboard icon). You choose which questionnaires are
+  needed now. You prepare them once, or fill them in straight away. On the right you see
+  how many questionnaires the measurement has and who they are for: one respondent type,
+  such as "Patient", or the number of types. See
+  [Manual measurements](/en/docs/epd/measure/measurements/).
+* **Automatic protocols** (the calendar icon). You start the protocol once. After that,
+  RoQua prepares the questionnaires again and again on a fixed schedule and sends the
+  invitations, until the protocol ends or someone stops it. See
+  [Automatic protocols](/en/docs/epd/measure/automatic_protocols).
 
-## Search and filter
+Your organization has set up which measurements and automatic protocols exist, and what
+they're for. Often it has also agreed which to use for which client or at which point
+in treatment. If you don't know what to start, ask your ROM coordinator, or check your
+organization's work instructions.
 
-<Screenshot src="/screenshots/epd/measure-filters.png" />
+Do you find yourself taking the same manual measurement on a fixed pattern, for example
+every three months? Then ask your ROM coordinator whether an automatic protocol can be
+set up for it. RoQua then prepares the questionnaires itself, and you no longer have to
+remember each round.
 
-To quickly find the right protocol you can filter the list in different ways:
+At the bottom of the list are your organization's **modules**, such as PETRA. A module
+is a separate application that works together with RoQua. Expand the module and click
+the button below it. You can also find the modules in the "Menu", under "Modules".
 
-### Department
+## Finding the right protocol
 
-With this filter you can limit the protocols to a specific department. This setting is saved to your user profile and is also used on other pages within RoQua.
+Use the filters at the top to shorten the list:
 
-### Measurement type
+* **"Show team"** shows only the protocols for that team, plus the protocols that apply
+  to all teams. You only see this filter if your organization uses teams.
+* **"Measurement type"** shows only "Auto protocols", only "Manual measurements" or only
+  "Modules".
+* **"Respondents"** shows only the measurements and automatic protocols for one
+  respondent type, for example "1st Parent" or "Teacher".
 
-Here you can filter by type of measurement:
-- **All**: shows all available protocols
-- **Auto-protocols**: only protocols that automatically prepare questionnaires
-- **Manual measurements**: protocols where you manually select and prepare questionnaires
-- **Expert modules**: special modules such as PETRA
+Do you know what a questionnaire is called, but not which protocol it's in? Type part of
+the name in the search field and click "Search". RoQua searches the names of protocols,
+measurements, automatic protocols, modules and questionnaires. The protocols it finds
+expand. If the questionnaire is in a measurement, it's listed after "Contains:", so you
+can see why that measurement is in the results.
 
-### Respondents
+Searching by questionnaire name only finds manual measurements. You find an automatic
+protocol only by the name of the automatic protocol itself.
 
-Filter by the type of respondent for whom the questionnaires are intended, for example patient, parent, partner or teacher.
+<Screenshot src="/screenshots/epd/measure-zoeken.png" />
 
-### Free text search
+### Favorites
 
-You can also search by text. The system then searches the following fields:
-- Protocol name
-- Measurement name
-- Questionnaire name
+If you mostly work with a few protocols, give them a star. With "Sort by" set to
+"Favorites first" they are at the top, and they're already expanded when you open the
+page. Favorites are personal. Your colleagues have their own.
 
-When you search for text, two things happen:
-- All protocols automatically expand, so you can immediately see what's in them
-- If a questionnaire name matches your search query, we show a list of the questionnaires that were found. This way you know exactly why a certain protocol appears in the results.
+"Favorites first" is the default. You can also sort by "Alphabetical A-Z" or
+"Alphabetical Z-A", or by "Default", the order in which the protocols were created. The
+next time you open the page, the sorting is back on "Favorites first".
+
+### The team matters beyond this page
+
+The team you choose is saved in your profile. So you see it again next time, and RoQua
+uses it elsewhere too:
+
+* Questionnaires you prepare or fill in are linked to your team. The data export shows
+  which team each questionnaire belongs to.
+* When you [prepare](/en/docs/epd/measure/measurements/klaarzetten) questionnaires, you
+  only see invitations for your team, plus the invitations that apply to all teams.
+* In [Invitation letters](/en/docs/epd/measure/notifications) and when creating a
+  report, the list of templates is already filtered to your team.
+
+So make sure the right team is selected before you prepare or fill in anything. Some
+organizations only show protocols once you've chosen a team. You then see "Choose team
+first".
+
+## Can't find a protocol?
+
+* **Check the filters.** If you get to this page through "Menu" → "Questionnaires",
+  "Measurement type" is already set to "Manual measurements" and you won't see automatic
+  protocols. Set the filter to "All types".
+* **Check the team.** You don't see a protocol that is only meant for another team.
+  Choose "Show all" to see everything, if your organization allows it.
+* **Still not there?** Then the protocol may have been switched off, or not set up for
+  this situation. Ask your ROM coordinator, who manages the protocols in the
+  [admin module](/en/docs/admin/rom_config/protocols).
