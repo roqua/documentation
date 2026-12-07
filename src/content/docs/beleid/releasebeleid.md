@@ -89,7 +89,7 @@ Vragenlijstwijzigingen staan los van software-uitrol: ze hebben hun eigen releas
 
 ## Communicatie en contactbeheer
 
-Functioneel beheer beheert in de RoQua Admin zelf de lijst van e-mailadressen die onze releasecommunicatie ontvangen (zie [Release notes](/docs/admin/other/release_notes/)). Wie in de lijst staat, krijgt zowel de meldingen van ingrijpende wijzigingen als het maandoverzicht. De lijst staat los van gebruikersaccounts, zodat je ook een gedeelde mailbox of helpdesk-adres kunt opgeven.
+Functioneel beheer beheert in de RoQua Admin zelf de lijst van e-mailadressen die onze releasecommunicatie ontvangen (zie [Release notes](/docs/admin/release_notes/)). Wie in de lijst staat, krijgt zowel de meldingen van ingrijpende wijzigingen als het maandoverzicht. De lijst staat los van gebruikersaccounts, zodat je ook een gedeelde mailbox of helpdesk-adres kunt opgeven.
 
 Het maandoverzicht gaat op de eerste van de maand uit en bevat alle wijzigingen sinds het vorige overzicht. Ingrijpende wijzigingen staan er volledig in, de overige wijzigingen met een korte samenvatting. De volledige beschrijving van elke wijziging staat bij de release notes in de RoQua Admin.
 

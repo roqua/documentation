@@ -12,6 +12,19 @@ export default defineConfig({
   redirects: {
     "/docs/index": "/docs/",
     "/en/docs/index": "/en/docs/",
+
+    // Beheermodule pages moved into the groups of the app's menu.
+    "/docs/admin/data_exports": "/docs/admin/data/data_exports/",
+    "/en/docs/admin/data_exports": "/en/docs/admin/data/data_exports/",
+    "/docs/admin/settings": "/docs/admin/organization/settings/",
+    "/en/docs/admin/settings": "/en/docs/admin/organization/settings/",
+    "/docs/admin/other": "/docs/admin/",
+    "/en/docs/admin/other": "/en/docs/admin/",
+    "/docs/admin/other/release_notes": "/docs/admin/release_notes/",
+    "/en/docs/admin/other/release_notes": "/en/docs/admin/release_notes/",
+    "/docs/admin/other/dossier_epd_id_changes": "/docs/admin/dossiers/dossier_epd_id_changes/",
+    "/en/docs/admin/other/dossier_epd_id_changes": "/en/docs/admin/dossiers/dossier_epd_id_changes/",
+    "/docs/admin/other/medo_migratie": "/docs/admin/dossiers/medo_migratie/",
   },
 
   integrations: [
